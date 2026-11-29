@@ -122,6 +122,7 @@ description: "会議の直前に「忘れていました」と言われないた
 - [議事録の送付メールをAIで書く｜決定事項が伝わる例文]({{ site.baseurl }}{% post_url 2026-11-07-ai-gijiroku-soufu-mail %})
 - [リスケのお願いメールをAIで書く｜日程変更の例文]({{ site.baseurl }}{% post_url 2026-11-19-ai-reschedule-mail %})
 - [PTA・自治会のお知らせ文と議事録をAIで下書きする手順]({{ site.baseurl }}{% post_url 2026-11-25-ai-pta-jichikai-oshirase-gijiroku %}) — 役員会のお知らせと議事録もあわせて整えたいとき
+- [会議の司会をAIで準備｜進行台本と声かけの例文]({{ site.baseurl }}{% post_url 2026-11-29-ai-kaigi-shikai-daihon %}) — リマインドを送ったあと、当日の進行を任されているときに
 
 ---
 

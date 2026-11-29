@@ -87,8 +87,11 @@ AIは便利ですが、万能ではありません。次の点だけは守って
 
 ## 関連記事
 
-- [敬語のチェックをAIに頼む｜メール前の見直し方]({{ site.baseurl }}{% post_url 2026-10-04-ai-keigo-check %})
-- [共働き家庭の献立・買い物リストをAIで作る]({{ site.baseurl }}{% post_url 2026-10-27-ai-kondate-kaimono-list %})
+- [ビジネスメールの敬語をAIでチェック｜二重敬語の直し方]({{ site.baseurl }}{% post_url 2026-10-04-ai-keigo-check %})
+- [共働きの献立と買い物リストをAIで作る｜1週間分を10分で]({{ site.baseurl }}{% post_url 2026-10-27-ai-kondate-kaimono-list %})
+- [資格試験の勉強計画をAIで作る｜社会人の学習スケジュール]({{ site.baseurl }}{% post_url 2026-10-31-ai-shikaku-benkyou-keikaku %}) — 学び直しで資格に挑戦してみたいときに
+- [PTA・自治会のお知らせ文と議事録をAIで下書きする手順]({{ site.baseurl }}{% post_url 2026-11-25-ai-pta-jichikai-oshirase-gijiroku %}) — 自治会や町内会の役員でお知らせ文を任されたときに
+- [副業の収支記録をAIで整える｜レシート・入金メモの仕分け]({{ site.baseurl }}{% post_url 2026-10-28-ai-fukugyou-shuushi-kiroku %}) — レシートや入金のメモを整理する使い方を知りたいときに
 
 ## まとめ
 

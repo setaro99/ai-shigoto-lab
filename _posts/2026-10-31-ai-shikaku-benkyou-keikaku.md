@@ -116,8 +116,11 @@ AIは、表やカレンダー風の一覧に整えるのが得意です。逆に
 
 ## 関連記事
 
-- [仕事の優先順位をAIで整理｜やることが多すぎる朝の使い方]({{ site.baseurl }}{% post_url 2026-10-05-ai-yusen-junni-todo %})
+- [仕事の優先順位をAIで整理｜やることが多すぎる朝の対処法]({{ site.baseurl }}{% post_url 2026-10-05-ai-yusen-junni-todo %})
 - [新人研修のOJTチェックリストをAIで作る｜教える側の時短]({{ site.baseurl }}{% post_url 2026-08-25-ai-ojt-checklist %})
+- [目標設定シートをAIで書く｜事務職の例文とプロンプト]({{ site.baseurl }}{% post_url 2026-11-22-ai-mokuhyo-settei-sheet %}) — 資格取得を職場の目標設定シートに書くときに
+- [研修報告書をAIで書く｜感想文で終わらない書き方と型]({{ site.baseurl }}{% post_url 2026-11-11-ai-kenshu-hokokusho %}) — 受けた研修や講座の内容を報告書にまとめるときに
+- [転職面接の想定問答をAIで練習｜答えが浅くなる原因と回答づくりのプロンプト]({{ site.baseurl }}{% post_url 2026-11-11-ai-tenshoku-mensetsu-taiou %}) — 資格を転職活動で話す準備をしたいときに
 
 ## まとめ
 

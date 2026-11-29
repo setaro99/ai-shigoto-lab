@@ -118,6 +118,9 @@ description: "学習塾講師・個人指導者向け。成績が伸び悩む生
 
 - [保育園の連絡帳をAIで書く｜その日の様子を伝える一言の型]({{ site.baseurl }}{% post_url 2026-10-29-ai-hoikuen-renrakucho %})
 - [ビジネスメールの敬語をAIでチェック｜二重敬語の直し方]({{ site.baseurl }}{% post_url 2026-10-04-ai-keigo-check %})
+- [クレーム対応メールをAIで書く｜顧客対応の例文とプロンプト]({{ site.baseurl }}{% post_url 2026-07-27-ai-claim-taiou-mail %}) — 保護者からの厳しいご意見に文面で答えるときに
+- [日程調整メールをAIで書く｜候補日提示から返信まで]({{ site.baseurl }}{% post_url 2026-07-30-ai-nittei-chosei-mail %}) — 面談の候補日を提示して日程を決めるときに
+- [会議のリマインドメールをAIで書く｜出欠確認つき例文]({{ site.baseurl }}{% post_url 2026-10-19-ai-kaigi-reminder-mail %}) — 面談や説明会の前日に確認の連絡を送るときに
 
 ## まとめ
 

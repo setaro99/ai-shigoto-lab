@@ -117,6 +117,7 @@ AIの出力は、そのまま送らず、次の点を確認してください。
 - [共働きの献立と買い物リストをAIで作る｜1週間分を10分で]({{ site.baseurl }}{% post_url 2026-10-27-ai-kondate-kaimono-list %})
 - [資格試験の勉強計画をAIで作る｜社会人の学習スケジュール]({{ site.baseurl }}{% post_url 2026-10-31-ai-shikaku-benkyou-keikaku %})
 - [議事録の送付メールをAIで書く｜決定事項が伝わる例文]({{ site.baseurl }}{% post_url 2026-11-07-ai-gijiroku-soufu-mail %})
+- [会議の司会をAIで準備｜進行台本と声かけの例文]({{ site.baseurl }}{% post_url 2026-11-29-ai-kaigi-shikai-daihon %}) — 会議の締めで、決定事項と宿題を読み上げて確認する側に回るときに
 
 ---
 
