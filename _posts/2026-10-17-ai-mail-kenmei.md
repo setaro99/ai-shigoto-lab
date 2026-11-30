@@ -95,6 +95,7 @@ AIが出した件名は、そのまま送らず次の点を見てください。
 - [日程調整メールをAIで書く｜候補日提示から返信まで]({{ site.baseurl }}{% post_url 2026-07-30-ai-nittei-chosei-mail %})
 - [ビジネスメールの敬語をAIでチェック｜二重敬語の直し方]({{ site.baseurl }}{% post_url 2026-10-04-ai-keigo-check %})
 - [AIメール術 完全まとめ｜お詫び・断り・催促・英語まで]({{ '/mail-guide/' | relative_url }})
+- [長いメールをAIで短くする｜要点が伝わる削り方]({{ site.baseurl }}{% post_url 2026-11-30-ai-nagai-mail-mijikaku %}) — 件名の次は本文。用件が埋もれない長さに整えたいときに
 
 ---
 

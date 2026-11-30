@@ -134,6 +134,7 @@ AIには、この6点を守らせたうえで、**ミスの内容と影響の大
 - [ミスの報告をAIで整える｜上司への第一報の書き方]({{ site.baseurl }}{% post_url 2026-10-10-ai-mistake-houkoku-mail %})
 - [メールの件名をAIで改善｜開封されやすい書き方とプロンプト]({{ site.baseurl }}{% post_url 2026-10-17-ai-mail-kenmei %})
 - [障害報告書をAIで書く｜非エンジニアにも伝わる構成]({{ site.baseurl }}{% post_url 2026-10-26-ai-shougai-hokokusho %})
+- [始末書をAIで書く｜反省文にならない書き方とプロンプト]({{ site.baseurl }}{% post_url 2026-07-31-ai-shimatsusho %}) — 訂正の連絡とは別に、社内へ経緯と再発防止策の提出を求められたときに
 
 ---
 

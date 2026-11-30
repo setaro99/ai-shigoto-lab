@@ -130,6 +130,7 @@ AIの指摘は便利ですが、そのまま正解とは限りません。次の
 - [ビジネス年賀状の文面をAIで作る｜添え書きの例文]({{ site.baseurl }}{% post_url 2026-11-15-ai-nengajo-soegaki %})
 - [AIメール術 完全まとめ｜お詫び・断り・催促・英語まで]({{ '/mail-guide/' | relative_url }})
 - [お悔やみメールをAIで書く｜訃報を受けた際の例文とプロンプト]({{ site.baseurl }}{% post_url 2026-09-09-ai-okuyami-mail %})
+- [長いメールをAIで短くする｜要点が伝わる削り方]({{ site.baseurl }}{% post_url 2026-11-30-ai-nagai-mail-mijikaku %}) — 敬語を整えたあと、前置きやクッション言葉の重なりを削りたいときに
 
 ---
 

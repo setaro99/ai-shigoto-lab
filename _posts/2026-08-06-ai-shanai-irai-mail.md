@@ -75,6 +75,7 @@ AIが作った文章はそのまま使えることが多いですが、社内で
 - [ビジネスメールの敬語をAIでチェック｜二重敬語の直し方]({{ site.baseurl }}{% post_url 2026-10-04-ai-keigo-check %})
 - [見積依頼メールをAIで書く｜相見積もりで失礼にならない例文]({{ site.baseurl }}{% post_url 2026-11-03-ai-mitsumori-irai-mail %}) — 社外の取引先への依頼版
 - [年末調整の社内案内文をAIで書く｜提出期限と回収の型]({{ site.baseurl }}{% post_url 2026-11-12-ai-nenmatsu-chosei-annai %}) — 全社員に提出をお願いする案内版
+- [長いメールをAIで短くする｜要点が伝わる削り方]({{ site.baseurl }}{% post_url 2026-11-30-ai-nagai-mail-mijikaku %}) — 依頼と期限を冒頭に出し、経緯を削って読まれやすくする方法
 
 ---
 
