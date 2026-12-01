@@ -49,6 +49,7 @@ description: "就業規則の改定周知、防災訓練や大掃除の案内、
 - [AI×広報・周知文 完全まとめ｜プレスリリース・社内報・住民向け案内まで]({{ '/koho-guide/' | relative_url }})
 - [AI×人事評価・面接 完全まとめ｜目標設定・自己評価・面接・有給申請まで]({{ '/jinji-guide/' | relative_url }})
 - [AIメール術 完全まとめ｜お詫び・断り・催促・英語まで]({{ '/mail-guide/' | relative_url }})
+- [AI×年末年始の仕事 完全まとめ｜休業案内・年末の挨拶・年賀状・新年の挨拶まで]({{ '/nenmatsu-guide/' | relative_url }})
 
 ---
 

@@ -106,6 +106,7 @@ AIの原稿はそのまま読むと、きれいすぎて「読み上げている
 - [プレゼン原稿をAIで作る｜スライドの箇条書きを話し言葉に]({{ site.baseurl }}{% post_url 2026-08-03-ai-presen-genko %})
 - [表彰状・感謝状をAIで書く｜文例とプロンプト]({{ site.baseurl }}{% post_url 2026-08-18-ai-hyoshojo-kanshajo %})
 - [オフィス大掃除の案内文と分担表をAIで作る手順]({{ site.baseurl }}{% post_url 2026-11-24-ai-osoji-annai-buntanhyo %}) — 年末のもう一つの幹事仕事に
+- [AI×年末年始の仕事 完全まとめ｜休業案内・年末の挨拶・年賀状・新年の挨拶まで]({{ '/nenmatsu-guide/' | relative_url }})
 
 ---
 

@@ -110,6 +110,7 @@ AIは、文章を一字ずつ機械的に確認するのが得意で、「何度
 - [Excelの表記ゆれをAIで統一｜全角半角のばらつき解消]({{ site.baseurl }}{% post_url 2026-08-16-ai-excel-hyokiyure %})
 - [長い資料をAIで要約する｜上司に3行で伝える手順]({{ site.baseurl }}{% post_url 2026-11-25-ai-shiryo-youyaku %}) — 自分が作る側ではなく、渡された長い資料を読んで報告するときに
 - [AI×事務作業 完全まとめ｜週報・引き継ぎ・社内文書まで]({{ '/gyomu-guide/' | relative_url }})
+- [送付状をAIで書く｜書類郵送・FAXの例文と型]({{ site.baseurl }}{% post_url 2026-12-01-ai-shorui-soufujo %}) — 郵送する書類の同封物を封入前に照合するときに
 
 ---
 

@@ -136,6 +136,7 @@ AIには「プロンプト②の文面を、来訪の多い相手向けに書き
 - [窓口受付時間の変更案内文をAIで書く｜住民向け周知術]({{ site.baseurl }}{% post_url 2026-09-25-ai-uketsuke-jikan-henkou-annai %}) — 移転に伴い受付時間も変わるときに
 - [AI×総務の仕事 完全まとめ｜社内周知・取引先へのお知らせ・年末の仕事まで]({{ '/soumu-guide/' | relative_url }})
 - [値上げ案内メールをAIで書く｜角が立たない例文とプロンプト]({{ site.baseurl }}{% post_url 2026-07-28-ai-neage-annai-mail %}) — 同じく取引先へ一斉に知らせる、価格改定の案内文
+- [送付状をAIで書く｜書類郵送・FAXの例文と型]({{ site.baseurl }}{% post_url 2026-12-01-ai-shorui-soufujo %}) — 移転の案内状や書類を郵送するときの送付状に
 
 ---
 

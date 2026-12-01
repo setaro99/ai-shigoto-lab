@@ -128,6 +128,7 @@ description: "会議後の議事録送付メールをAIで5分で下書きする
 - [会議メモからToDoをAIで抽出｜担当・期限つきの一覧に]({{ site.baseurl }}{% post_url 2026-10-16-ai-kaigi-todo-chushutsu %})
 - [会議のリマインドメールをAIで書く｜出欠確認つき例文]({{ site.baseurl }}{% post_url 2026-10-19-ai-kaigi-reminder-mail %})
 - [AIメール術 完全まとめ｜お詫び・断り・催促・英語まで]({{ '/mail-guide/' | relative_url }})
+- [送付状をAIで書く｜書類郵送・FAXの例文と型]({{ site.baseurl }}{% post_url 2026-12-01-ai-shorui-soufujo %}) — 紙の書類を郵送・FAXで送るときの送付状に
 
 ---
 
