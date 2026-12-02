@@ -78,6 +78,7 @@ AIが作った文面はすぐに使える完成度ですが、急いでいると
 - [不在時の自動返信メールをAIで作る｜例文とプロンプト]({{ site.baseurl }}{% post_url 2026-10-11-ai-fuzai-jido-henshin %})
 - [異動・転勤の挨拶メールをAIで書く｜例文とプロンプト]({{ site.baseurl }}{% post_url 2026-08-05-ai-ido-tenkin-aisatsu-mail %})
 - [保育園の連絡帳をAIで書く｜その日の様子を伝える一言の型]({{ site.baseurl }}{% post_url 2026-10-29-ai-hoikuen-renrakucho %})
+- [会議の欠席メールをAIで書く｜角が立たない例文と型]({{ site.baseurl }}{% post_url 2026-12-02-ai-kaigi-kesseki-mail %}) — 出勤はするが、会議だけ出られないときに
 
 ---
 

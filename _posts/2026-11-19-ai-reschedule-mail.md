@@ -118,6 +118,7 @@ AIが作った文面を送る前に、次の点を確認してください。
 - [返信が遅れたメールをAIで書く｜お詫びと返信を一度に]({{ site.baseurl }}{% post_url 2026-11-09-ai-henshin-okure-mail %})
 - [Slack・Teamsの文面をAIで整える｜メールより気軽に]({{ site.baseurl }}{% post_url 2026-08-21-ai-shanai-chat-message %}) — 社内の相手へのリスケをチャットで伝えるとき
 - [早退・欠勤・遅刻メールをAIで書く｜プロンプト付き]({{ site.baseurl }}{% post_url 2026-08-19-ai-chikoku-kekkin-mail %}) — 体調不良などで当日休む連絡が必要なときに
+- [会議の欠席メールをAIで書く｜角が立たない例文と型]({{ site.baseurl }}{% post_url 2026-12-02-ai-kaigi-kesseki-mail %}) — 日程は動かさず、自分だけ欠席すると伝えるときに
 
 ---
 

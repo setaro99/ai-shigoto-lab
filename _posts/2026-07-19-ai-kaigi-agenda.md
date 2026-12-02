@@ -88,6 +88,7 @@ AIが作ったアジェンダはそのまま配れることが多いですが、
 - [プレゼン原稿をAIで作る｜スライドの箇条書きを話し言葉に]({{ site.baseurl }}{% post_url 2026-08-03-ai-presen-genko %})
 - [議事録の送付メールをAIで書く｜決定事項が伝わる例文]({{ site.baseurl }}{% post_url 2026-11-07-ai-gijiroku-soufu-mail %})
 - [会議の司会をAIで準備｜進行台本と声かけの例文]({{ site.baseurl }}{% post_url 2026-11-29-ai-kaigi-shikai-daihon %}) — アジェンダができたあと、当日の司会の声かけまで用意しておきたいときに
+- [会議の欠席メールをAIで書く｜角が立たない例文と型]({{ site.baseurl }}{% post_url 2026-12-02-ai-kaigi-kesseki-mail %}) — 会議に出られないとき、自分の議題の扱いを主催者へ伝える
 
 ---
 

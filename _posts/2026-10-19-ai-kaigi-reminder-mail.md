@@ -123,6 +123,7 @@ description: "会議の直前に「忘れていました」と言われないた
 - [リスケのお願いメールをAIで書く｜日程変更の例文]({{ site.baseurl }}{% post_url 2026-11-19-ai-reschedule-mail %})
 - [PTA・自治会のお知らせ文と議事録をAIで下書きする手順]({{ site.baseurl }}{% post_url 2026-11-25-ai-pta-jichikai-oshirase-gijiroku %}) — 役員会のお知らせと議事録もあわせて整えたいとき
 - [会議の司会をAIで準備｜進行台本と声かけの例文]({{ site.baseurl }}{% post_url 2026-11-29-ai-kaigi-shikai-daihon %}) — リマインドを送ったあと、当日の進行を任されているときに
+- [会議の欠席メールをAIで書く｜角が立たない例文と型]({{ site.baseurl }}{% post_url 2026-12-02-ai-kaigi-kesseki-mail %}) — リマインドを受けて、出られないと返す側の文面
 
 ---
 

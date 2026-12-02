@@ -25,6 +25,18 @@ description: "プレスリリース、社内報、住民向けの案内文まで
 - [窓口受付時間の変更案内文をAIで書く｜住民向け周知術]({{ site.baseurl }}{% post_url 2026-09-25-ai-uketsuke-jikan-henkou-annai %}) — 変更点を最初の一文で伝える
 - [PTA・自治会のお知らせ文と議事録をAIで下書きする手順]({{ site.baseurl }}{% post_url 2026-11-25-ai-pta-jichikai-oshirase-gijiroku %}) — PTA・自治会・管理組合の役員として、保護者・住民向けのお知らせを書く方へ
 
+## ほかのまとめページ
+
+場面やテーマごとに、記事をまとめたページがほかにもあります。
+
+- [AIメール術 完全まとめ｜お詫び・断り・催促・英語まで]({{ '/mail-guide/' | relative_url }})
+- [AI×Excel活用 完全まとめ｜関数・VBA・ピボット・エラー値まで]({{ '/excel-guide/' | relative_url }})
+- [AI×事務作業 完全まとめ｜週報・引き継ぎ・社内文書まで]({{ '/gyomu-guide/' | relative_url }})
+- [AI×報告書 完全まとめ｜週報・月次・出張・ミスの報告まで]({{ '/houkoku-guide/' | relative_url }})
+- [AI×総務の仕事 完全まとめ｜社内周知・取引先へのお知らせ・年末の仕事まで]({{ '/soumu-guide/' | relative_url }})
+- [AI×人事評価・面接 完全まとめ｜目標設定・自己評価・面接・有給申請まで]({{ '/jinji-guide/' | relative_url }})
+- [AI×年末年始の仕事 完全まとめ｜休業案内・年末の挨拶・年賀状・新年の挨拶まで]({{ '/nenmatsu-guide/' | relative_url }})
+
 ---
 
 住民向けの案内文のほかにも、起案文書や議会対応、審議会資料など「正確さと分かりやすさの両方が求められる自治体職員の場面」のプロンプトを収録した本があります。**[『公務員のためのAI文書・住民対応術』](https://www.amazon.co.jp/dp/B0HJN2WSY3)**（著: イイヅカ ミナト／¥499・Kindle Unlimited会員は¥0）。

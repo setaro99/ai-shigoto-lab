@@ -24,6 +24,18 @@ description: "週報・日報、月次報告、出張報告書、ヒヤリハッ
 
 - [ミスの報告をAIで整える｜上司への第一報の書き方]({{ site.baseurl }}{% post_url 2026-10-10-ai-mistake-houkoku-mail %}) — 「第一報」と「続報」の型
 
+## ほかのまとめページ
+
+場面やテーマごとに、記事をまとめたページがほかにもあります。
+
+- [AIメール術 完全まとめ｜お詫び・断り・催促・英語まで]({{ '/mail-guide/' | relative_url }})
+- [AI×Excel活用 完全まとめ｜関数・VBA・ピボット・エラー値まで]({{ '/excel-guide/' | relative_url }})
+- [AI×事務作業 完全まとめ｜週報・引き継ぎ・社内文書まで]({{ '/gyomu-guide/' | relative_url }})
+- [AI×総務の仕事 完全まとめ｜社内周知・取引先へのお知らせ・年末の仕事まで]({{ '/soumu-guide/' | relative_url }})
+- [AI×人事評価・面接 完全まとめ｜目標設定・自己評価・面接・有給申請まで]({{ '/jinji-guide/' | relative_url }})
+- [AI×広報・周知文 完全まとめ｜プレスリリース・社内報・住民向け案内まで]({{ '/koho-guide/' | relative_url }})
+- [AI×年末年始の仕事 完全まとめ｜休業案内・年末の挨拶・年賀状・新年の挨拶まで]({{ '/nenmatsu-guide/' | relative_url }})
+
 ---
 
 報告メールや議事録、会議後の連絡など、「伝える順番」を型にしておくと文章づくりが楽になります。その型を場面別にまとめた本が **[『AI議事録・メール術』](https://www.amazon.co.jp/dp/B0H92BMX67)**（著: イイヅカ ミナト／¥499・Kindle Unlimited会員は¥0）です。
