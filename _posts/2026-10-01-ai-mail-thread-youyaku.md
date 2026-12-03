@@ -137,6 +137,7 @@ AIの要約は便利ですが、そのまま信じて動くのは危険です。
 - [AI×事務作業 完全まとめ]({{ '/gyomu-guide/' | relative_url }})
 - [長い資料をAIで要約する｜上司に3行で伝える手順]({{ site.baseurl }}{% post_url 2026-11-25-ai-shiryo-youyaku %}) — メールではなく、数十ページの資料や通知文の要点をつかみたいときに
 - [長いメールをAIで短くする｜要点が伝わる削り方]({{ site.baseurl }}{% post_url 2026-11-30-ai-nagai-mail-mijikaku %}) — 受け取った側ではなく、自分が書いた下書きを短くしたいときに
+- [メール転送の一言をAIで書く｜上司・社外への例文と型]({{ site.baseurl }}{% post_url 2026-12-03-ai-mail-tensou-hitokoto %}) — 要約したやり取りを、上司や担当者へ転送して引き継ぐときに
 
 ---
 

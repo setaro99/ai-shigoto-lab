@@ -96,6 +96,7 @@ AIが出した件名は、そのまま送らず次の点を見てください。
 - [ビジネスメールの敬語をAIでチェック｜二重敬語の直し方]({{ site.baseurl }}{% post_url 2026-10-04-ai-keigo-check %})
 - [AIメール術 完全まとめ｜お詫び・断り・催促・英語まで]({{ '/mail-guide/' | relative_url }})
 - [長いメールをAIで短くする｜要点が伝わる削り方]({{ site.baseurl }}{% post_url 2026-11-30-ai-nagai-mail-mijikaku %}) — 件名の次は本文。用件が埋もれない長さに整えたいときに
+- [メール転送の一言をAIで書く｜上司・社外への例文と型]({{ site.baseurl }}{% post_url 2026-12-03-ai-mail-tensou-hitokoto %}) — 「Fw:」が並んだ件名を直し、冒頭の添え書きも整えたいときに
 
 ---
 

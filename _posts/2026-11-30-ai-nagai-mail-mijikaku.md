@@ -117,6 +117,7 @@ AIが短くした文面は、読みやすくなる一方で、大事なものが
 - [長いメールのやり取りをAIで要約｜経緯を3分で把握]({{ site.baseurl }}{% post_url 2026-10-01-ai-mail-thread-youyaku %})
 - [ビジネスメールの敬語をAIでチェック｜二重敬語の直し方]({{ site.baseurl }}{% post_url 2026-10-04-ai-keigo-check %})
 - [社内依頼メールをAIで書く｜催促にならない言い回し]({{ site.baseurl }}{% post_url 2026-08-06-ai-shanai-irai-mail %})
+- [メール転送の一言をAIで書く｜上司・社外への例文と型]({{ site.baseurl }}{% post_url 2026-12-03-ai-mail-tensou-hitokoto %}) — 転送するメールの冒頭に添える数行を整えたいときに
 
 ---
 
