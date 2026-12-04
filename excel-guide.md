@@ -32,6 +32,7 @@ description: "関数・VBAマクロ・ピボットテーブル・エラー値・
 - [前任者のExcel関数をAIに解説させる｜読めない数式の読み方]({{ site.baseurl }}{% post_url 2026-11-10-ai-excel-kansu-kaisetsu %}) — 引き継いだ長い数式を貼って、1行ずつ日本語で解説してもらい、検算で確かめる方法
 - [Excelで氏名を姓と名に分ける｜AIで関数を作る方法]({{ site.baseurl }}{% post_url 2026-11-13-ai-excel-shimei-bunkatsu %}) — 全角・半角スペースの混在を吸収して分割し、スペースのない氏名は「要確認」にして人が直す方法
 - [Excelの複数シートを1つにまとめる｜AIに頼む手順]({{ site.baseurl }}{% post_url 2026-11-23-ai-excel-fukusu-sheet-matome %}) — 月別・支店別のシートを、バージョンとくり返しの有無に合う方法で1枚の一覧にまとめ、行数と合計で検算する方法
+- [差し込み印刷をAIに聞く｜宛名ラベルの作り方と直し方]({{ site.baseurl }}{% post_url 2026-12-04-ai-sashikomi-insatsu %}) — Excelの住所録の見出しと刷りたいものを伝えて、Wordで宛名を刷る手順を作ってもらう方法
 
 ## 自動化（VBA）
 
@@ -60,3 +61,5 @@ description: "関数・VBAマクロ・ピボットテーブル・エラー値・
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0H93XVJP1">Amazonで見る →</a>
 
 職種を問わず使える『プロンプトの型図鑑』など他の巻もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+
+『ExcelをAIに書かせる本』がどんな人に向けた本かは、本の一覧の紹介文にまとめています → **[『ExcelをAIに書かせる本』の紹介文を読む]({{ '/books/' | relative_url }}#excel)**

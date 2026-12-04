@@ -125,6 +125,7 @@ AIに数式を頼むときは、次の3点を伝えると、一度で使える�
 - [CSVの文字化け・先頭の0消えをAIで直す｜Excelの開き方]({{ site.baseurl }}{% post_url 2026-10-14-ai-excel-csv-mojibake %})
 - [前任者のExcel関数をAIに解説させる｜読めない数式の読み方]({{ site.baseurl }}{% post_url 2026-11-10-ai-excel-kansu-kaisetsu %})
 - [Excelピボットテーブルの作り方をAIに聞く｜クロス集計]({{ site.baseurl }}{% post_url 2026-08-08-ai-pivot-table %}) — 分けた姓・名や部署ごとに人数を集計するときに
+- [差し込み印刷をAIに聞く｜宛名ラベルの作り方と直し方]({{ site.baseurl }}{% post_url 2026-12-04-ai-sashikomi-insatsu %}) — 整えた住所録から宛名ラベルや封筒を刷るときに
 
 ---
 

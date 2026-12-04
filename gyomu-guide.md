@@ -118,3 +118,5 @@ description: "週報・引き継ぎ書・社内アナウンス・送別会案内
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HDR1NXCN">Amazonで見る →</a>
 
 Excel特化の『ExcelをAIに書かせる本』など他の巻もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+
+『プロンプトの型図鑑』がどんな人に向けた本かは、本の一覧の紹介文にまとめています → **[『プロンプトの型図鑑』の紹介文を読む]({{ '/books/' | relative_url }}#prompt)**

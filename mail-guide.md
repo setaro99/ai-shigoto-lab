@@ -91,3 +91,5 @@ description: "お詫び・断り・催促・クレーム対応・値上げ案内
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0H92BMX67">Amazonで見る →</a>
 
 職種を問わず使える『プロンプトの型図鑑』など他の巻もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+
+『AI議事録・メール術』がどんな人に向けた本かは、本の一覧の紹介文にまとめています → **[『AI議事録・メール術』の紹介文を読む]({{ '/books/' | relative_url }}#mail)**

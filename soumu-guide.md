@@ -60,3 +60,5 @@ description: "就業規則の改定周知、防災訓練や大掃除の案内、
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HBN9MMKL">Amazonで見る →</a>
 
 職場での頼み方や優先順位づけをまとめた『事務職のためのAI段取り術』、職種を問わず使える『プロンプトの型図鑑』など他の巻もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+
+『経理・総務のAI活用大全』がどんな人に向けた本かは、本の一覧の紹介文にまとめています → **[『経理・総務のAI活用大全』の紹介文を読む]({{ '/books/' | relative_url }}#keiri-soumu)**

@@ -44,3 +44,5 @@ description: "プレスリリース、社内報、住民向けの案内文まで
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HJN2WSY3">Amazonで見る →</a>
 
 プレスリリースや社内報など企業の広報にも使える、AIへの頼み方の「型」を30個まとめた『プロンプトの型図鑑』など他の巻もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+
+『公務員のためのAI文書・住民対応術』がどんな人に向けた本かは、本の一覧の紹介文にまとめています → **[『公務員のためのAI文書・住民対応術』の紹介文を読む]({{ '/books/' | relative_url }}#komuin)**
