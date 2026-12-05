@@ -121,6 +121,7 @@ AIが整えた文面でも、送る前に人の目で次を確認してくださ
 - [見積依頼メールをAIで書く｜相見積もりで失礼にならない例文]({{ site.baseurl }}{% post_url 2026-11-03-ai-mitsumori-irai-mail %}) — 納期を巡るやり取りを減らす、依頼時の条件の揃え方
 - [ドライバーへの配送指示をAIで整える｜伝達ミスを防ぐ型]({{ site.baseurl }}{% post_url 2026-11-04-ai-driver-haiso-shiji %})
 - [返信が遅れたメールをAIで書く｜お詫びと返信を一度に]({{ site.baseurl }}{% post_url 2026-11-09-ai-henshin-okure-mail %})
+- [締め切り延長のお願いメールをAIで書く｜例文と型]({{ site.baseurl }}{% post_url 2026-12-05-ai-shimekiri-encho-mail %}) — 自分の提出物の期限を延ばしてもらいたいときに
 
 ---
 

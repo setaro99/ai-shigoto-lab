@@ -154,4 +154,4 @@ AIが作るのは下書きまでです。最後に自分の言葉で言い直し
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HHSBLTY9">Amazonで見る →</a>
 
-メールの言葉選びをまとめた『AI議事録・メール術』、職種を問わず使える『プロンプトの型図鑑』など、「AI仕事術ラボ」シリーズのほかの巻もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+メールの言葉選びをまとめた[『AI議事録・メール術』]({{ '/books/' | relative_url }}#mail)、職種を問わず使える[『プロンプトの型図鑑』]({{ '/books/' | relative_url }}#prompt)など、「AI仕事術ラボ」シリーズのほかの巻もあります → **[本の一覧]({{ '/books/' | relative_url }})**

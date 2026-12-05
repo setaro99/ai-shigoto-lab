@@ -173,4 +173,4 @@ AIの下書きは整って見えますが、次の点は自分の目で確かめ
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0H92BMX67">Amazonで見る →</a>
 
-仕事の頼み方や優先順位のつけ方を扱う『事務職のためのAI段取り術』、職種を問わず使える『プロンプトの型図鑑』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+仕事の頼み方や優先順位のつけ方を扱う[『事務職のためのAI段取り術』]({{ '/books/' | relative_url }}#jimu)、職種を問わず使える[『プロンプトの型図鑑』]({{ '/books/' | relative_url }}#prompt)もあります → **[本の一覧]({{ '/books/' | relative_url }})**

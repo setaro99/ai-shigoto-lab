@@ -74,6 +74,7 @@ AIが作った文章はそのまま使えることが多いですが、社外・
 - [請求書送付メールをAIで書く｜添え状の例文とプロンプト]({{ site.baseurl }}{% post_url 2026-09-29-ai-seikyusho-soufu-mail %})
 - [返信が遅れたメールをAIで書く｜お詫びと返信を一度に]({{ site.baseurl }}{% post_url 2026-11-09-ai-henshin-okure-mail %})
 - [年末調整の社内案内文をAIで書く｜提出期限と回収の型]({{ site.baseurl }}{% post_url 2026-11-12-ai-nenmatsu-chosei-annai %}) — 社内の書類回収と未提出者へのリマインド
+- [締め切り延長のお願いメールをAIで書く｜例文と型]({{ site.baseurl }}{% post_url 2026-12-05-ai-shimekiri-encho-mail %}) — 逆に、自分が期限の延長をお願いする側になったときに
 
 ---
 

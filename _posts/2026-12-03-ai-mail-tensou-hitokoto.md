@@ -145,4 +145,4 @@ AIが整えてくれるのは添え書きの部分だけです。転送でいち
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0H92BMX67">Amazonで見る →</a>
 
-頼み方・断り方や段取りに強い『事務職のためのAI段取り術』、職種を問わず使える『プロンプトの型図鑑』など、「AI仕事術ラボ」シリーズのほかの巻もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+頼み方・断り方や段取りに強い[『事務職のためのAI段取り術』]({{ '/books/' | relative_url }}#jimu)、職種を問わず使える[『プロンプトの型図鑑』]({{ '/books/' | relative_url }}#prompt)など、「AI仕事術ラボ」シリーズのほかの巻もあります → **[本の一覧]({{ '/books/' | relative_url }})**

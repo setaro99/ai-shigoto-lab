@@ -125,4 +125,4 @@ AIが手伝えるのは、材料を引き出すことと、形を整えること
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HDR1NXCN">Amazonで見る →</a>
 
-段取りや頼み方をまとめた『事務職のためのAI段取り術』、メールの言葉選びをまとめた『AI議事録・メール術』など、「AI仕事術ラボ」シリーズのほかの巻もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+段取りや頼み方をまとめた[『事務職のためのAI段取り術』]({{ '/books/' | relative_url }}#jimu)、メールの言葉選びをまとめた[『AI議事録・メール術』]({{ '/books/' | relative_url }}#mail)など、「AI仕事術ラボ」シリーズのほかの巻もあります → **[本の一覧]({{ '/books/' | relative_url }})**

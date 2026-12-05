@@ -158,4 +158,4 @@ AIに頼む前に、相手ごとに次のメモを用意してください。
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0H92BMX67">Amazonで見る →</a>
 
-職種を問わず使える『プロンプトの型図鑑』、職場の頼み方・断り方をまとめた『事務職のためのAI段取り術』など、「AI仕事術ラボ」シリーズのほかの巻もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+職種を問わず使える[『プロンプトの型図鑑』]({{ '/books/' | relative_url }}#prompt)、職場の頼み方・断り方をまとめた[『事務職のためのAI段取り術』]({{ '/books/' | relative_url }}#jimu)など、「AI仕事術ラボ」シリーズのほかの巻もあります → **[本の一覧]({{ '/books/' | relative_url }})**

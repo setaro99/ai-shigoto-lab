@@ -130,4 +130,4 @@ AIが整えた送付状は、形が整って見えるぶん、中身の誤りに
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HHSBLTY9">Amazonで見る →</a>
 
-請求書や稟議書まわりに強い『経理・総務のAI活用大全』、職種を問わず使える『プロンプトの型図鑑』など、「AI仕事術ラボ」シリーズのほかの巻もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+請求書や稟議書まわりに強い[『経理・総務のAI活用大全』]({{ '/books/' | relative_url }}#keiri-soumu)、職種を問わず使える[『プロンプトの型図鑑』]({{ '/books/' | relative_url }}#prompt)など、「AI仕事術ラボ」シリーズのほかの巻もあります → **[本の一覧]({{ '/books/' | relative_url }})**

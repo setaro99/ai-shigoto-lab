@@ -158,4 +158,4 @@ AIが教えるボタンの名前は、Wordのバージョンによって実際�
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HDR1NXCN">Amazonで見る →</a>
 
-住所録の整形や集計をまとめた『ExcelをAIに書かせる本』、職場の段取りを扱う『事務職のためのAI段取り術』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+住所録の整形や集計をまとめた[『ExcelをAIに書かせる本』]({{ '/books/' | relative_url }}#excel)、職場の段取りを扱う[『事務職のためのAI段取り術』]({{ '/books/' | relative_url }}#jimu)もあります → **[本の一覧]({{ '/books/' | relative_url }})**

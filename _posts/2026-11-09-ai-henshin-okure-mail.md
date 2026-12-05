@@ -125,6 +125,7 @@ description: "返信が遅れたときのビジネスメールをAIで書く方�
 - [お歳暮のお礼メールをAIで書く｜取引先向け例文]({{ site.baseurl }}{% post_url 2026-11-20-ai-oseibo-orei-mail %}) — お礼が遅れた場合の書き方も
 - [新年の挨拶メールをAIで書く｜仕事始めの例文と型]({{ site.baseurl }}{% post_url 2026-11-26-ai-nenshi-aisatsu-mail %}) — 休み中に届いていた挨拶メールへ返信するとき
 - [AI×年末年始の仕事 完全まとめ｜休業案内・年末の挨拶・年賀状・新年の挨拶まで]({{ '/nenmatsu-guide/' | relative_url }})
+- [締め切り延長のお願いメールをAIで書く｜例文と型]({{ site.baseurl }}{% post_url 2026-12-05-ai-shimekiri-encho-mail %}) — 期限を過ぎる前に、延長をお願いしておきたいときに
 
 ---
 

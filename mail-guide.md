@@ -22,6 +22,7 @@ description: "お詫び・断り・催促・クレーム対応・値上げ案内
 - [不採用通知メールをAIで書く｜例文とプロンプト]({{ site.baseurl }}{% post_url 2026-08-15-ai-fusaiyou-tsuuchi-mail %}) — 結果への触れ方を簡潔にしつつ、感謝が伝わる不採用連絡
 - [値下げ要求への返信メールをAIで書く｜価格交渉のプロンプト]({{ site.baseurl }}{% post_url 2026-09-08-ai-nesage-yokyu-mail %}) — 要求を受け止めつつ代替案を示して関係を保つ返信の型
 - [早退・欠勤・遅刻メールをAIで書く｜プロンプト付き]({{ site.baseurl }}{% post_url 2026-08-19-ai-chikoku-kekkin-mail %}) — 急な連絡でも要点が伝わり、周囲への配慮も添えられる一文
+- [締め切り延長のお願いメールをAIで書く｜例文と型]({{ site.baseurl }}{% post_url 2026-12-05-ai-shimekiri-encho-mail %}) — 結論・新しい期限・現状・相手への影響の順で、間に合わないと気づいた日のうちに伝える
 
 ## 顧客対応・節目のメール
 
