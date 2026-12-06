@@ -150,6 +150,7 @@ AIが教えるメニュー名やボタンの位置は、Excelのバージョン�
 - [Excelピボットテーブルの作り方をAIに聞く｜クロス集計]({{ site.baseurl }}{% post_url 2026-08-08-ai-pivot-table %}) — まとめた一覧を月別・取引先別に集計するときに
 - [Excelで2つの表を突合する｜差分・重複をAIで見つける]({{ site.baseurl }}{% post_url 2026-10-12-ai-excel-totsugo %}) — 二重に入った行を探したいときに
 - [VBAマクロをAIに書かせる｜未経験でも業務自動化]({{ site.baseurl }}{% post_url 2026-07-20-ai-vba-macro %}) — マクロでまとめる方法を選んだ方へ
+- [Excelの印刷がはみ出す｜AIに聞く1ページに収める方法]({{ site.baseurl }}{% post_url 2026-12-06-ai-excel-insatsu-hamidashi %}) — まとめた一覧を紙に刷るときに
 - [AI×Excel活用 完全まとめ]({{ '/excel-guide/' | relative_url }})
 
 ---
@@ -158,4 +159,4 @@ AIが教えるメニュー名やボタンの位置は、Excelのバージョン�
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0H93XVJP1">Amazonで見る →</a>
 
-職種を問わず使える『プロンプトの型図鑑』、職場の段取りをまとめた『事務職のためのAI段取り術』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+職種を問わず使える[『プロンプトの型図鑑』]({{ '/books/' | relative_url }}#prompt)、職場の段取りをまとめた[『事務職のためのAI段取り術』]({{ '/books/' | relative_url }}#jimu)もあります → **[本の一覧]({{ '/books/' | relative_url }})**

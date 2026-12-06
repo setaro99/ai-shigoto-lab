@@ -159,4 +159,4 @@ AIが作るのはあくまで下書きです。「この人は腰を痛めてい
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HBN9MMKL">Amazonで見る →</a>
 
-職場での頼み方や優先順位づけをまとめた『事務職のためのAI段取り術』、職種を問わず使える『プロンプトの型図鑑』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+職場での頼み方や優先順位づけをまとめた[『事務職のためのAI段取り術』]({{ '/books/' | relative_url }}#jimu)、職種を問わず使える[『プロンプトの型図鑑』]({{ '/books/' | relative_url }}#prompt)もあります → **[本の一覧]({{ '/books/' | relative_url }})**

@@ -150,6 +150,7 @@ AIが教えるボタンの名前は、Wordのバージョンによって実際�
 - [ビジネス年賀状の文面をAIで作る｜添え書きの例文]({{ site.baseurl }}{% post_url 2026-11-15-ai-nengajo-soegaki %}) — 宛名を刷り終えたあとの一言に
 - [Excelで氏名を姓と名に分ける｜AIで関数を作る方法]({{ site.baseurl }}{% post_url 2026-11-13-ai-excel-shimei-bunkatsu %}) — 住所録の氏名を整えたいときに
 - [Excelの表記ゆれをAIで統一｜全角半角のばらつき解消]({{ site.baseurl }}{% post_url 2026-08-16-ai-excel-hyokiyure %}) — 会社名や住所の書き方をそろえたいときに
+- [Excelの印刷がはみ出す｜AIに聞く1ページに収める方法]({{ site.baseurl }}{% post_url 2026-12-06-ai-excel-insatsu-hamidashi %}) — 住所録や一覧表そのものを紙に刷るときに
 - [AI×事務作業 完全まとめ]({{ '/gyomu-guide/' | relative_url }})
 
 ---

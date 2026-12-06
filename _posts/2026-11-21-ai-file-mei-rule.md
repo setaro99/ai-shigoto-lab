@@ -147,4 +147,4 @@ AIが出した案は、そのまま採用せず「うちの部署で本当に守
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HDR1NXCN">Amazonで見る →</a>
 
-職場の段取りと気配りをまとめた『事務職のためのAI段取り術』、ExcelをAIに任せる『ExcelをAIに書かせる本』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+職場の段取りと気配りをまとめた[『事務職のためのAI段取り術』]({{ '/books/' | relative_url }}#jimu)、ExcelをAIに任せる[『ExcelをAIに書かせる本』]({{ '/books/' | relative_url }}#excel)もあります → **[本の一覧]({{ '/books/' | relative_url }})**

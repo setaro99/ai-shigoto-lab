@@ -130,4 +130,4 @@ AIが出した要約は、あくまで下書きです。上司に伝える前に
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HDR1NXCN">Amazonで見る →</a>
 
-職場での頼み方や優先順位づけをまとめた『事務職のためのAI段取り術』、管理職向けの『AI議事録・メール術』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+職場での頼み方や優先順位づけをまとめた[『事務職のためのAI段取り術』]({{ '/books/' | relative_url }}#jimu)、管理職向けの[『AI議事録・メール術』]({{ '/books/' | relative_url }}#mail)もあります → **[本の一覧]({{ '/books/' | relative_url }})**

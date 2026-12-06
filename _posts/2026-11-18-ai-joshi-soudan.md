@@ -140,4 +140,4 @@ AIが整えた文面は、そのまま使う前に次の点を確認してくだ
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HHSBLTY9">Amazonで見る →</a>
 
-報連相やビジネスマナーの基本を場面別にまとめた『新社会人のためのAIビジネスマナー相談室』、職種を問わず使える『プロンプトの型図鑑』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+報連相やビジネスマナーの基本を場面別にまとめた[『新社会人のためのAIビジネスマナー相談室』]({{ '/books/' | relative_url }}#shinshakaijin)、職種を問わず使える[『プロンプトの型図鑑』]({{ '/books/' | relative_url }}#prompt)もあります → **[本の一覧]({{ '/books/' | relative_url }})**

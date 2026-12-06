@@ -33,6 +33,7 @@ description: "関数・VBAマクロ・ピボットテーブル・エラー値・
 - [Excelで氏名を姓と名に分ける｜AIで関数を作る方法]({{ site.baseurl }}{% post_url 2026-11-13-ai-excel-shimei-bunkatsu %}) — 全角・半角スペースの混在を吸収して分割し、スペースのない氏名は「要確認」にして人が直す方法
 - [Excelの複数シートを1つにまとめる｜AIに頼む手順]({{ site.baseurl }}{% post_url 2026-11-23-ai-excel-fukusu-sheet-matome %}) — 月別・支店別のシートを、バージョンとくり返しの有無に合う方法で1枚の一覧にまとめ、行数と合計で検算する方法
 - [差し込み印刷をAIに聞く｜宛名ラベルの作り方と直し方]({{ site.baseurl }}{% post_url 2026-12-04-ai-sashikomi-insatsu %}) — Excelの住所録の見出しと刷りたいものを伝えて、Wordで宛名を刷る手順を作ってもらう方法
+- [Excelの印刷がはみ出す｜AIに聞く1ページに収める方法]({{ site.baseurl }}{% post_url 2026-12-06-ai-excel-insatsu-hamidashi %}) — 表の大きさ・用紙・症状・ゴールを伝えて、横幅を1ページに収め、2枚目以降にも見出しを出す設定手順を作ってもらう方法
 
 ## 自動化（VBA）
 

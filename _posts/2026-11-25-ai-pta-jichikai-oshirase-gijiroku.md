@@ -143,4 +143,4 @@ AIが作るのは下書きです。「あの家庭は今年、事情があって
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HSK4WJKS">Amazonで見る →</a>
 
-議事録や社内の連絡文を整える『AI議事録・メール術』など、ほかの巻もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+議事録や社内の連絡文を整える[『AI議事録・メール術』]({{ '/books/' | relative_url }}#mail)など、ほかの巻もあります → **[本の一覧]({{ '/books/' | relative_url }})**
