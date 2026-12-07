@@ -123,6 +123,7 @@ AIが整えた送付状は、形が整って見えるぶん、中身の誤りに
 - [提出前の資料チェックをAIで｜誤字・数字ミスの見つけ方]({{ site.baseurl }}{% post_url 2026-10-09-ai-shiryo-misu-check %})
 - [ビジネスメールの敬語をAIでチェック｜二重敬語の直し方]({{ site.baseurl }}{% post_url 2026-10-04-ai-keigo-check %})
 - [差し込み印刷をAIに聞く｜宛名ラベルの作り方と直し方]({{ site.baseurl }}{% post_url 2026-12-04-ai-sashikomi-insatsu %}) — 送付状や封筒の宛名をExcelの住所録からまとめて刷るときに
+- [受領メールをAIで書く｜「受け取りました」の例文と型]({{ site.baseurl }}{% post_url 2026-12-07-ai-juryo-kakunin-mail %}) — 書類を受け取った側として、届いたことを知らせるときに
 
 ---
 

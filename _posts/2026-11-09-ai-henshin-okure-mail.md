@@ -126,6 +126,7 @@ description: "返信が遅れたときのビジネスメールをAIで書く方�
 - [新年の挨拶メールをAIで書く｜仕事始めの例文と型]({{ site.baseurl }}{% post_url 2026-11-26-ai-nenshi-aisatsu-mail %}) — 休み中に届いていた挨拶メールへ返信するとき
 - [AI×年末年始の仕事 完全まとめ｜休業案内・年末の挨拶・年賀状・新年の挨拶まで]({{ '/nenmatsu-guide/' | relative_url }})
 - [締め切り延長のお願いメールをAIで書く｜例文と型]({{ site.baseurl }}{% post_url 2026-12-05-ai-shimekiri-encho-mail %}) — 期限を過ぎる前に、延長をお願いしておきたいときに
+- [受領メールをAIで書く｜「受け取りました」の例文と型]({{ site.baseurl }}{% post_url 2026-12-07-ai-juryo-kakunin-mail %}) — 届いたその場で「受け取りました」だけ先に返しておきたいときに
 
 ---
 
@@ -133,4 +134,4 @@ description: "返信が遅れたときのビジネスメールをAIで書く方�
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0H92BMX67">Amazonで見る →</a>
 
-職種を問わず使える『プロンプトの型図鑑』や、事務職向けの『事務職のためのAI段取り術』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+職種を問わず使える[『プロンプトの型図鑑』]({{ '/books/' | relative_url }}#prompt)や、事務職向けの[『事務職のためのAI段取り術』]({{ '/books/' | relative_url }}#jimu)もあります → **[本の一覧]({{ '/books/' | relative_url }})**

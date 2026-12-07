@@ -90,6 +90,7 @@ AIが作った文面はそのまま使えることが多いですが、送信前
 - [名刺交換後の挨拶メールをAIで書く｜当日中に送る例文]({{ site.baseurl }}{% post_url 2026-11-06-ai-meishi-koukan-aisatsu-mail %})
 - [年末の挨拶メールをAIで書く｜取引先向け例文とプロンプト]({{ site.baseurl }}{% post_url 2026-11-08-ai-nenmatsu-aisatsu-mail %})
 - [お歳暮のお礼メールをAIで書く｜取引先向け例文]({{ site.baseurl }}{% post_url 2026-11-20-ai-oseibo-orei-mail %}) — 品物をいただいたときのお礼
+- [受領メールをAIで書く｜「受け取りました」の例文と型]({{ site.baseurl }}{% post_url 2026-12-07-ai-juryo-kakunin-mail %}) — 資料や書類が届いたことを、お礼と一緒に手短に知らせたいときに
 
 ---
 

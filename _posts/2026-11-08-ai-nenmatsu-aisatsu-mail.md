@@ -144,4 +144,4 @@ AとBだけでも「今年の一文」を入れるだけで、受け取る側の
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0H92BMX67">Amazonで見る →</a>
 
-職種を問わず使える『プロンプトの型図鑑』や、事務職向けの『事務職のためのAI段取り術』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+職種を問わず使える[『プロンプトの型図鑑』]({{ '/books/' | relative_url }}#prompt)や、事務職向けの[『事務職のためのAI段取り術』]({{ '/books/' | relative_url }}#jimu)もあります → **[本の一覧]({{ '/books/' | relative_url }})**

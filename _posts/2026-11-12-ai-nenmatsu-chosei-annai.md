@@ -125,4 +125,4 @@ AIの出力を社内に配信する前に、次の5点を確認します。
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HBN9MMKL">Amazonで見る →</a>
 
-AIへの頼み方そのものを身につけたい方には『プロンプトの型図鑑』、メール全般なら『AI議事録・メール術』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+AIへの頼み方そのものを身につけたい方には[『プロンプトの型図鑑』]({{ '/books/' | relative_url }}#prompt)、メール全般なら[『AI議事録・メール術』]({{ '/books/' | relative_url }}#mail)もあります → **[本の一覧]({{ '/books/' | relative_url }})**

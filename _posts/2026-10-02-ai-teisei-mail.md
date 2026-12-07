@@ -135,6 +135,7 @@ AIには、この6点を守らせたうえで、**ミスの内容と影響の大
 - [メールの件名をAIで改善｜開封されやすい書き方とプロンプト]({{ site.baseurl }}{% post_url 2026-10-17-ai-mail-kenmei %})
 - [障害報告書をAIで書く｜非エンジニアにも伝わる構成]({{ site.baseurl }}{% post_url 2026-10-26-ai-shougai-hokokusho %})
 - [始末書をAIで書く｜反省文にならない書き方とプロンプト]({{ site.baseurl }}{% post_url 2026-07-31-ai-shimatsusho %}) — 訂正の連絡とは別に、社内へ経緯と再発防止策の提出を求められたときに
+- [受領メールをAIで書く｜「受け取りました」の例文と型]({{ site.baseurl }}{% post_url 2026-12-07-ai-juryo-kakunin-mail %}) — 受け取った側として、添付の不足を穏やかに伝えたいときに
 
 ---
 

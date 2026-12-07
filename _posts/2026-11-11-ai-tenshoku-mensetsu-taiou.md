@@ -68,4 +68,4 @@ description: "転職面接で聞かれる質問への答えを、AIで下書き�
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HG4TG1PS">Amazonで見る →</a>
 
-プロンプトの基本の型を学べる『プロンプトの型図鑑』も、職種を問わず使えます → **[本の一覧]({{ '/books/' | relative_url }})**
+プロンプトの基本の型を学べる[『プロンプトの型図鑑』]({{ '/books/' | relative_url }}#prompt)も、職種を問わず使えます → **[本の一覧]({{ '/books/' | relative_url }})**

@@ -142,4 +142,4 @@ AIの案を選ぶときや、自分で書き足すときは、次の3つの型�
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HHSBLTY9">Amazonで見る →</a>
 
-取引先とのメールに強い『AI議事録・メール術』、職種を問わず使える『プロンプトの型図鑑』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+取引先とのメールに強い[『AI議事録・メール術』]({{ '/books/' | relative_url }}#mail)、職種を問わず使える[『プロンプトの型図鑑』]({{ '/books/' | relative_url }}#prompt)もあります → **[本の一覧]({{ '/books/' | relative_url }})**
