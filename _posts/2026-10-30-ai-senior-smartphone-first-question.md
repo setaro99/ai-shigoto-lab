@@ -103,4 +103,4 @@ AIが使いこなせない原因は、年齢でも機械の苦手意識でもな
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HBN8FY76">Amazonで見る →</a>
 
-職種を問わず使える『プロンプトの型図鑑』、共働き家庭向けの『時短家事のためのAI活用術』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+職種を問わず使える[『プロンプトの型図鑑』]({{ '/books/' | relative_url }}#prompt)、共働き家庭向けの[『時短家事のためのAI活用術』]({{ '/books/' | relative_url }}#kaji)もあります → **[本の一覧]({{ '/books/' | relative_url }})**

@@ -132,4 +132,4 @@ description: "学習塾講師・個人指導者向け。成績が伸び悩む生
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HNH1G53T">Amazonで見る →</a>
 
-職種を問わず使える『プロンプトの型図鑑』、保育士・教員向けの『保育士・教員のためのAI時短術』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+職種を問わず使える[『プロンプトの型図鑑』]({{ '/books/' | relative_url }}#prompt)、保育士・教員向けの[『保育士・教員のためのAI時短術』]({{ '/books/' | relative_url }}#hoiku-kyoin)もあります → **[本の一覧]({{ '/books/' | relative_url }})**

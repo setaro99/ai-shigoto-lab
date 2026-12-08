@@ -151,6 +151,7 @@ AIが教えるメニュー名やボタンの位置は、Excelのバージョン�
 - [Excelで2つの表を突合する｜差分・重複をAIで見つける]({{ site.baseurl }}{% post_url 2026-10-12-ai-excel-totsugo %}) — 二重に入った行を探したいときに
 - [VBAマクロをAIに書かせる｜未経験でも業務自動化]({{ site.baseurl }}{% post_url 2026-07-20-ai-vba-macro %}) — マクロでまとめる方法を選んだ方へ
 - [Excelの印刷がはみ出す｜AIに聞く1ページに収める方法]({{ site.baseurl }}{% post_url 2026-12-06-ai-excel-insatsu-hamidashi %}) — まとめた一覧を紙に刷るときに
+- [Excelの重複をAIに聞く｜名簿のダブりを安全に消す方法]({{ site.baseurl }}{% post_url 2026-12-08-ai-excel-choufuku-sakujo %}) — まとめた一覧の中に、同じ行が重なって入っていたときに
 - [AI×Excel活用 完全まとめ]({{ '/excel-guide/' | relative_url }})
 
 ---

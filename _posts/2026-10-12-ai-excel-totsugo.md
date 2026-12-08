@@ -132,6 +132,7 @@ Excelの一覧の中で、同じ値が重複している行に印を付けたい
 - [Excelで氏名を姓と名に分ける｜AIで関数を作る方法]({{ site.baseurl }}{% post_url 2026-11-13-ai-excel-shimei-bunkatsu %})
 - [前任者のExcel関数をAIに解説させる｜読めない数式の読み方]({{ site.baseurl }}{% post_url 2026-11-10-ai-excel-kansu-kaisetsu %})
 - [Excelの複数シートを1つにまとめる｜AIに頼む手順]({{ site.baseurl }}{% post_url 2026-11-23-ai-excel-fukusu-sheet-matome %})
+- [Excelの重複をAIに聞く｜名簿のダブりを安全に消す方法]({{ site.baseurl }}{% post_url 2026-12-08-ai-excel-choufuku-sakujo %}) — 2つの表ではなく、1つの名簿の中のダブりを整理したいときに
 
 ---
 
