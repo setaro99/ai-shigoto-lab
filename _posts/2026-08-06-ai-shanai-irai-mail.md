@@ -77,6 +77,7 @@ AIが作った文章はそのまま使えることが多いですが、社内で
 - [メール転送の一言をAIで書く｜上司・社外への例文と型]({{ site.baseurl }}{% post_url 2026-12-03-ai-mail-tensou-hitokoto %}) — 届いたメールを転送して、判断や対応をお願いするときに
 - [年末調整の社内案内文をAIで書く｜提出期限と回収の型]({{ site.baseurl }}{% post_url 2026-11-12-ai-nenmatsu-chosei-annai %}) — 全社員に提出をお願いする案内版
 - [長いメールをAIで短くする｜要点が伝わる削り方]({{ site.baseurl }}{% post_url 2026-11-30-ai-nagai-mail-mijikaku %}) — 依頼と期限を冒頭に出し、経緯を削って読まれやすくする方法
+- [承諾メールをAIで書く｜依頼を引き受ける例文と型]({{ site.baseurl }}{% post_url 2026-12-09-ai-shodaku-mail %}) — 逆に、頼まれた側として引き受ける返事を書くときに
 
 ---
 

@@ -165,6 +165,7 @@ AIの下書きは整って見えますが、次の点は自分の目で確かめ
 - [上司への相談をAIで整理｜伝わる切り出し方と型]({{ site.baseurl }}{% post_url 2026-11-18-ai-joshi-soudan %}) — 延長の前に、優先順位を相談したいときに
 - [返信が遅れたメールをAIで書く｜お詫びと返信を一度に]({{ site.baseurl }}{% post_url 2026-11-09-ai-henshin-okure-mail %}) — すでに期限を過ぎてしまったときに
 - [催促メールをAIで書く｜角の立たない例文とプロンプト]({{ site.baseurl }}{% post_url 2026-07-24-ai-saisoku-mail %}) — 逆に、待つ側になったときに
+- [承諾メールをAIで書く｜依頼を引き受ける例文と型]({{ site.baseurl }}{% post_url 2026-12-09-ai-shodaku-mail %}) — そもそも引き受ける時点で、範囲と期限をそろえておきたいときに
 - [AIメール術 完全まとめ｜お詫び・断り・催促・英語まで]({{ '/mail-guide/' | relative_url }})
 
 ---

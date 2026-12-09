@@ -112,4 +112,4 @@ ChatGPT・Copilot・Gemini・Claudeのどれでも使えます。【 】の部�
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HDRF4Z5C">Amazonで見る →</a>
 
-職種を問わず使える『プロンプトの型図鑑』、個人事業主向けの『個人事業主のためのAI事務所化計画』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+職種を問わず使える[『プロンプトの型図鑑』]({{ '/books/' | relative_url }}#prompt)、個人事業主向けの[『個人事業主のためのAI事務所化計画』]({{ '/books/' | relative_url }}#kojin-jigyo)もあります → **[本の一覧]({{ '/books/' | relative_url }})**
