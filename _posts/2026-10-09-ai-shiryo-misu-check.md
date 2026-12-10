@@ -119,4 +119,4 @@ AIは、文章を一字ずつ機械的に確認するのが得意で、「何度
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HDR1NXCN">Amazonで見る →</a>
 
-事務職の段取りに特化した『事務職のためのAI段取り術』、メール全般の『AI議事録・メール術』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+事務職の段取りに特化した[『事務職のためのAI段取り術』]({{ '/books/' | relative_url }}#jimu)、メール全般の[『AI議事録・メール術』]({{ '/books/' | relative_url }}#mail)もあります → **[本の一覧]({{ '/books/' | relative_url }})**

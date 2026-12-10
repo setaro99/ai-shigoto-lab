@@ -127,6 +127,7 @@ description: "返信が遅れたときのビジネスメールをAIで書く方�
 - [AI×年末年始の仕事 完全まとめ｜休業案内・年末の挨拶・年賀状・新年の挨拶まで]({{ '/nenmatsu-guide/' | relative_url }})
 - [締め切り延長のお願いメールをAIで書く｜例文と型]({{ site.baseurl }}{% post_url 2026-12-05-ai-shimekiri-encho-mail %}) — 期限を過ぎる前に、延長をお願いしておきたいときに
 - [受領メールをAIで書く｜「受け取りました」の例文と型]({{ site.baseurl }}{% post_url 2026-12-07-ai-juryo-kakunin-mail %}) — 届いたその場で「受け取りました」だけ先に返しておきたいときに
+- [忘年会のお礼メールをAIで書く｜上司・取引先への例文]({{ site.baseurl }}{% post_url 2026-12-10-ai-bonenkai-orei-mail %}) — 忘年会や会食のお礼が数日遅れてしまったときに
 
 ---
 

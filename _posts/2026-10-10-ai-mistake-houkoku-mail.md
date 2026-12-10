@@ -129,4 +129,4 @@ description: "仕事でミスをしたとき、上司に何をどの順で伝え
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HHSBLTY9">Amazonで見る →</a>
 
-職種を問わず使える『プロンプトの型図鑑』、メール全般の『AI議事録・メール術』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+職種を問わず使える[『プロンプトの型図鑑』]({{ '/books/' | relative_url }}#prompt)、メール全般の[『AI議事録・メール術』]({{ '/books/' | relative_url }}#mail)もあります → **[本の一覧]({{ '/books/' | relative_url }})**
