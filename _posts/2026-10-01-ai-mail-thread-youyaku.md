@@ -145,4 +145,4 @@ AIの要約は便利ですが、そのまま信じて動くのは危険です。
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HDR1NXCN">Amazonで見る →</a>
 
-メールや議事録に特化した『AI議事録・メール術』、事務職向けの『事務職のためのAI段取り術』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+メールや議事録に特化した[『AI議事録・メール術』]({{ '/books/' | relative_url }}#mail)、事務職向けの[『事務職のためのAI段取り術』]({{ '/books/' | relative_url }}#jimu)もあります → **[本の一覧]({{ '/books/' | relative_url }})**

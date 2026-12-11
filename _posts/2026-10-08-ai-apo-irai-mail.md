@@ -122,6 +122,7 @@ AIの下書きは、そのまま送らずに次の点を確認してください
 - [見積依頼メールをAIで書く｜相見積もりで失礼にならない例文]({{ site.baseurl }}{% post_url 2026-11-03-ai-mitsumori-irai-mail %}) — 相手に回答期限を伝える依頼メールの型
 - [名刺交換後の挨拶メールをAIで書く｜当日中に送る例文]({{ site.baseurl }}{% post_url 2026-11-06-ai-meishi-koukan-aisatsu-mail %})
 - [リスケのお願いメールをAIで書く｜日程変更の例文]({{ site.baseurl }}{% post_url 2026-11-19-ai-reschedule-mail %})
+- [紹介メールをAIで書く｜人をつなぐ例文と型]({{ site.baseurl }}{% post_url 2026-12-11-ai-shokai-mail %}) — 知人や取引先を介して相手につないでもらうときに
 
 ---
 
@@ -129,4 +130,4 @@ AIの下書きは、そのまま送らずに次の点を確認してください
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0H532X5Q3">Amazonで見る →</a>
 
-職種を問わず使える『プロンプトの型図鑑』、メール全般の『AI議事録・メール術』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+職種を問わず使える[『プロンプトの型図鑑』]({{ '/books/' | relative_url }}#prompt)、メール全般の[『AI議事録・メール術』]({{ '/books/' | relative_url }}#mail)もあります → **[本の一覧]({{ '/books/' | relative_url }})**

@@ -138,6 +138,7 @@ AIが整えてくれるのは添え書きの部分だけです。転送でいち
 - [メールの件名をAIで改善｜開封されやすい書き方とプロンプト]({{ site.baseurl }}{% post_url 2026-10-17-ai-mail-kenmei %})
 - [社内依頼メールをAIで書く｜催促にならない言い回し]({{ site.baseurl }}{% post_url 2026-08-06-ai-shanai-irai-mail %})
 - [上司への相談をAIで整理｜伝わる切り出し方と型]({{ site.baseurl }}{% post_url 2026-11-18-ai-joshi-soudan %})
+- [紹介メールをAIで書く｜人をつなぐ例文と型]({{ site.baseurl }}{% post_url 2026-12-11-ai-shokai-mail %}) — 転送ではなく、人と人を引き合わせるメールを書くときに
 
 ---
 

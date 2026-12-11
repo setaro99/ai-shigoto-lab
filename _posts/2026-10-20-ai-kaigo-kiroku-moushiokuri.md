@@ -117,6 +117,7 @@ description: "介護記録や申し送りの文章に毎回時間がかかる方
 - [電話の伝言メモをAIで整える｜取り次ぎ漏れを防ぐ型]({{ site.baseurl }}{% post_url 2026-10-13-ai-denwa-dengon-memo %})
 - [会議メモからToDoをAIで抽出｜担当・期限つきの一覧に]({{ site.baseurl }}{% post_url 2026-10-16-ai-kaigi-todo-chushutsu %})
 - [あいまいな指示をAIで整理｜上司への聞き返し方]({{ site.baseurl }}{% post_url 2026-10-06-ai-aimai-shiji-kikikaeshi %})
+- [看護師の申し送りをAIで整える｜観察と報告を分けて1分で伝える型]({{ site.baseurl }}{% post_url 2026-12-10-ai-kango-moushiokuri-seiri %}) — 病棟の申し送りを、観察した事実と引き継ぎ事項に分けるときに
 
 ---
 

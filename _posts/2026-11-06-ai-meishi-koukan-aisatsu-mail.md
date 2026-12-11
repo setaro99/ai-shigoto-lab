@@ -125,6 +125,7 @@ AIが得意なのは敬語の整えと構成です。一方で、**会話の事�
 - [AIメール術 完全まとめ｜お詫び・断り・催促・英語まで]({{ '/mail-guide/' | relative_url }})
 - [年末の挨拶メールをAIで書く｜取引先向け例文とプロンプト]({{ site.baseurl }}{% post_url 2026-11-08-ai-nenmatsu-aisatsu-mail %})
 - [後任の挨拶メールをAIで書く｜担当引き継ぎ時の例文]({{ site.baseurl }}{% post_url 2026-11-17-ai-kounin-aisatsu-mail %})
+- [紹介メールをAIで書く｜人をつなぐ例文と型]({{ site.baseurl }}{% post_url 2026-12-11-ai-shokai-mail %}) — 名刺交換した相手を、別の人に引き合わせるときに
 
 ---
 

@@ -91,6 +91,7 @@ AIが作った報告書は読みやすい形に整っていますが、そのま
 - [介護記録・申し送りをAIで整える｜事実と所見を分ける型]({{ site.baseurl }}{% post_url 2026-10-20-ai-kaigo-kiroku-moushiokuri %})
 - [障害報告書をAIで書く｜非エンジニアにも伝わる構成]({{ site.baseurl }}{% post_url 2026-10-26-ai-shougai-hokokusho %})
 - [ドライバーへの配送指示をAIで整える｜伝達ミスを防ぐ型]({{ site.baseurl }}{% post_url 2026-11-04-ai-driver-haiso-shiji %})
+- [看護師の申し送りをAIで整える｜観察と報告を分けて1分で伝える型]({{ site.baseurl }}{% post_url 2026-12-10-ai-kango-moushiokuri-seiri %}) — 日々の申し送りで、事実と引き継ぎ事項を分けて伝えるときに
 
 ---
 
