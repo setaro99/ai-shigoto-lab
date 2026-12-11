@@ -120,4 +120,4 @@ AIに任せるのは、事実の整理と文章の清書までです。**判断�
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HJNGBCYD">Amazonで見る →</a>
 
-メールや議事録の悩みには『AI議事録・メール術』、職種を問わず使える『プロンプトの型図鑑』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+メールや議事録の悩みには[『AI議事録・メール術』]({{ '/books/' | relative_url }}#mail)、職種を問わず使える[『プロンプトの型図鑑』]({{ '/books/' | relative_url }}#prompt)もあります → **[本の一覧]({{ '/books/' | relative_url }})**
