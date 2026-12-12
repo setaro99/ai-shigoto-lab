@@ -140,6 +140,7 @@ AIの説明どおりに進めても、次の点は自分の目で確かめてく
 - [Excelで氏名を姓と名に分ける｜AIで関数を作る方法]({{ site.baseurl }}{% post_url 2026-11-13-ai-excel-shimei-bunkatsu %}) — 名簿の氏名の列を整えたいときに
 - [Excelの複数シートを1つにまとめる｜AIに頼む手順]({{ site.baseurl }}{% post_url 2026-11-23-ai-excel-fukusu-sheet-matome %}) — まとめたあとに重複が出てきたときに
 - [差し込み印刷をAIに聞く｜宛名ラベルの作り方と直し方]({{ site.baseurl }}{% post_url 2026-12-04-ai-sashikomi-insatsu %}) — 整理した名簿から宛名を刷るときに
+- [Excelの空白行をAIに聞く｜一括で消す安全な手順]({{ site.baseurl }}{% post_url 2026-12-12-ai-excel-kuhaku-gyo-sakujo %}) — ダブりを消したあと、表の途中に残った空白行も詰めたいときに
 - [AI×Excel活用 完全まとめ]({{ '/excel-guide/' | relative_url }})
 
 ---

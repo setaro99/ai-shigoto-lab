@@ -87,6 +87,7 @@ AIが出したグループ分けや統一候補はかなり精度が高いこと
 - [ファイル名の付け方をAIで決める｜共有フォルダの命名ルール]({{ site.baseurl }}{% post_url 2026-11-21-ai-file-mei-rule %}) — セルの中だけでなくファイル名のばらつきもそろえたいときに
 - [Excelの複数シートを1つにまとめる｜AIに頼む手順]({{ site.baseurl }}{% post_url 2026-11-23-ai-excel-fukusu-sheet-matome %})
 - [Excelの重複をAIに聞く｜名簿のダブりを安全に消す方法]({{ site.baseurl }}{% post_url 2026-12-08-ai-excel-choufuku-sakujo %}) — 表記をそろえたあと、同じ人や会社が何行も入っていないか確かめたいときに
+- [Excelの空白行をAIに聞く｜一括で消す安全な手順]({{ site.baseurl }}{% post_url 2026-12-12-ai-excel-kuhaku-gyo-sakujo %}) — 余分なスペースを消したあと、中身のない行もまとめて詰めたいときに
 
 ---
 

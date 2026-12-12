@@ -114,6 +114,7 @@ CSVの文字化けや先頭の0消えは、ファイルの不具合ではなく*
 - [Excelの印刷がはみ出す｜AIに聞く1ページに収める方法]({{ site.baseurl }}{% post_url 2026-12-06-ai-excel-insatsu-hamidashi %}) — 開けたCSVの一覧を紙に刷るときに
 - [副業の収支記録をAIで整える｜レシート・入金メモの仕分け]({{ site.baseurl }}{% post_url 2026-10-28-ai-fukugyou-shuushi-kiroku %})
 - [Excelの複数シートを1つにまとめる｜AIに頼む手順]({{ site.baseurl }}{% post_url 2026-11-23-ai-excel-fukusu-sheet-matome %})
+- [Excelの空白行をAIに聞く｜一括で消す安全な手順]({{ site.baseurl }}{% post_url 2026-12-12-ai-excel-kuhaku-gyo-sakujo %}) — 開いたCSVに空白行が点々と入っていたときに
 
 ---
 

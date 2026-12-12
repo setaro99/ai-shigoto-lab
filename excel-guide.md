@@ -35,6 +35,7 @@ description: "関数・VBAマクロ・ピボットテーブル・エラー値・
 - [差し込み印刷をAIに聞く｜宛名ラベルの作り方と直し方]({{ site.baseurl }}{% post_url 2026-12-04-ai-sashikomi-insatsu %}) — Excelの住所録の見出しと刷りたいものを伝えて、Wordで宛名を刷る手順を作ってもらう方法
 - [Excelの印刷がはみ出す｜AIに聞く1ページに収める方法]({{ site.baseurl }}{% post_url 2026-12-06-ai-excel-insatsu-hamidashi %}) — 表の大きさ・用紙・症状・ゴールを伝えて、横幅を1ページに収め、2枚目以降にも見出しを出す設定手順を作ってもらう方法
 - [Excelの重複をAIに聞く｜名簿のダブりを安全に消す方法]({{ site.baseurl }}{% post_url 2026-12-08-ai-excel-choufuku-sakujo %}) — 「何が同じなら同じとみなすか」を先に決め、印を付けて確かめてから、名簿のダブりを消す手順を作ってもらう方法
+- [Excelの空白行をAIに聞く｜一括で消す安全な手順]({{ site.baseurl }}{% post_url 2026-12-12-ai-excel-kuhaku-gyo-sakujo %}) — 「全部の列が空の行」だけに印を付け、件数を確かめてから、表の途中の空白行をまとめて消す手順を作ってもらう方法
 
 ## 自動化（VBA）
 
