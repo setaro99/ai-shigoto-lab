@@ -123,7 +123,7 @@ AIの説明どおりに進めても、次の点は自分の目で確かめてく
 - [Excelの重複をAIに聞く｜名簿のダブりを安全に消す方法]({{ site.baseurl }}{% post_url 2026-12-08-ai-excel-choufuku-sakujo %}) — 空白行を詰めたあと、同じデータのダブりも片づけたいときに
 - [Excelの表記ゆれをAIで統一｜全角半角のばらつき解消]({{ site.baseurl }}{% post_url 2026-08-16-ai-excel-hyokiyure %}) — 余分なスペースや全角・半角の違いを整えたいときに
 - [Excelの複数シートを1つにまとめる｜AIに頼む手順]({{ site.baseurl }}{% post_url 2026-11-23-ai-excel-fukusu-sheet-matome %}) — まとめた表に空白行や小計行が混ざったときに
-- [Excelピボットテーブルの作り方をAIに聞く｜クロス集計の手順]({{ site.baseurl }}{% post_url 2026-08-08-ai-pivot-table %}) — 空白行を消した表を集計したいときに
+- [Excelピボットテーブルの作り方をAIに聞く｜クロス集計]({{ site.baseurl }}{% post_url 2026-08-08-ai-pivot-table %}) — 空白行を消した表を集計したいときに
 - [AI×Excel活用 完全まとめ]({{ '/excel-guide/' | relative_url }})
 
 ---
