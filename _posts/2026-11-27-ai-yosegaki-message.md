@@ -147,6 +147,7 @@ AIが作るのは下書きまでです。最後に自分の言葉で言い直し
 - [表彰状・感謝状をAIで書く｜文例とプロンプト]({{ site.baseurl }}{% post_url 2026-08-18-ai-hyoshojo-kanshajo %}) — あらたまった形で感謝を伝えるときに
 - [お祝いメールをAIで書く｜昇進・開業の例文とプロンプト]({{ site.baseurl }}{% post_url 2026-11-05-ai-oiwai-mail %}) — 栄転や昇進を祝うメールはこちら
 - [Slack・Teamsの文面をAIで整える｜メールより気軽に]({{ site.baseurl }}{% post_url 2026-08-21-ai-shanai-chat-message %}) — 寄せ書きの依頼をチャットで回すときの文面に
+- [AI×年度末・新年度の仕事 完全まとめ｜評価・異動の挨拶・引き継ぎ・新人の受け入れまで]({{ '/nendomatsu-guide/' | relative_url }}) — 年度の変わり目に重なる文書を場面別に
 
 ---
 

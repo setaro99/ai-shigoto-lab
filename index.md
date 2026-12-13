@@ -14,6 +14,7 @@ title: AI仕事術ラボ｜コピペで使えるAI仕事術
 困っている場面が決まっている方は、こちらからどうぞ。関連する記事を1ページにまとめています。
 
 - [年末年始の仕事]({{ '/nenmatsu-guide/' | relative_url }}) — 休業案内・年末の挨拶・年賀状・新年の挨拶
+- [年度末・新年度の仕事]({{ '/nendomatsu-guide/' | relative_url }}) — 自己評価・異動や退職の挨拶・引き継ぎ・新人の受け入れ
 - [メール]({{ '/mail-guide/' | relative_url }}) — お詫び・断り・催促・日程調整・英語
 - [Excel]({{ '/excel-guide/' | relative_url }}) — 関数・VBA・ピボット・エラー値
 - [事務作業]({{ '/gyomu-guide/' | relative_url }}) — 週報・引き継ぎ・社内文書

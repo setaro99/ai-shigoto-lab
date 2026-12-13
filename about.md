@@ -30,6 +30,7 @@ description: "「AI仕事術ラボ」の運営方針・執筆者・制作体制�
 - [AI×人事評価・面接 完全まとめ]({{ '/jinji-guide/' | relative_url }})
 - [AI×広報・周知文 完全まとめ]({{ '/koho-guide/' | relative_url }})
 - [AI×年末年始の仕事 完全まとめ]({{ '/nenmatsu-guide/' | relative_url }})
+- [AI×年度末・新年度の仕事 完全まとめ]({{ '/nendomatsu-guide/' | relative_url }})
 
 ## 運営者・実績
 

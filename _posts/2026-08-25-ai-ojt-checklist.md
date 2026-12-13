@@ -65,6 +65,8 @@ OJTチェックリストが作りにくいのは、教える内容が頭にな�
 - [院内研修の案内文をAIで書く｜看護部向け周知のポイント]({{ site.baseurl }}{% post_url 2026-09-21-ai-innai-kenshu-annai %})
 - [資格試験の勉強計画をAIで作る｜社会人の学習スケジュール]({{ site.baseurl }}{% post_url 2026-10-31-ai-shikaku-benkyou-keikaku %})
 - [研修報告書をAIで書く｜感想文で終わらない書き方と型]({{ site.baseurl }}{% post_url 2026-11-11-ai-kenshu-hokokusho %})
+- [資格試験の間違いノートをAIで作る｜過去問の復習の型]({{ site.baseurl }}{% post_url 2026-12-13-ai-shikaku-machigai-note %}) — 新人が資格取得を目指すとき、過去問の復習の仕方を伝えたいときに
+- [AI×年度末・新年度の仕事 完全まとめ｜評価・異動の挨拶・引き継ぎ・新人の受け入れまで]({{ '/nendomatsu-guide/' | relative_url }}) — 年度の変わり目に重なる文書を場面別に
 
 ---
 

@@ -97,6 +97,7 @@ AIが作った案内文は読みやすく整っていますが、そのまま各
 - [社内アンケートの質問文をAIで作る｜設問設計のコツ]({{ site.baseurl }}{% post_url 2026-08-24-ai-anketo-shitsumon-sekkei %})
 - [資格試験の勉強計画をAIで作る｜社会人の学習スケジュール]({{ site.baseurl }}{% post_url 2026-10-31-ai-shikaku-benkyou-keikaku %})
 - [研修報告書をAIで書く｜感想文で終わらない書き方と型]({{ site.baseurl }}{% post_url 2026-11-11-ai-kenshu-hokokusho %})
+- [看護師の申し送りをAIで整える｜観察と報告を分けて1分で伝える型]({{ site.baseurl }}{% post_url 2026-12-10-ai-kango-moushiokuri-seiri %}) — 病棟の申し送りを観察と判断に分けて短く伝えたいときに
 
 ---
 
