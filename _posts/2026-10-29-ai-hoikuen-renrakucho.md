@@ -118,6 +118,7 @@ ChatGPT・Copilot・Gemini・Claudeのどれでも使えます。【 】の部�
 - [スマホのAIに最初に聞く質問｜50代からの使い始め方]({{ site.baseurl }}{% post_url 2026-10-30-ai-senior-smartphone-first-question %})
 - [塾の保護者連絡・三者面談の準備をAIで｜伝え方の型]({{ site.baseurl }}{% post_url 2026-11-01-ai-juku-hogosha-mendan %})
 - [介護記録・申し送りをAIで整える｜事実と所見を分ける型]({{ site.baseurl }}{% post_url 2026-10-20-ai-kaigo-kiroku-moushiokuri %}) — 事実と見立てを分けて書く考え方の応用
+- [介護施設から家族への連絡文をAIで書く｜様子の伝え方と例文]({{ site.baseurl }}{% post_url 2026-12-14-ai-kaigo-kazoku-renraku %}) — 「様子を伝える一言」を介護施設のご家族向けに応用した例
 
 ## まとめ
 

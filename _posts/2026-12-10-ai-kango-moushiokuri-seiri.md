@@ -113,6 +113,7 @@ AIに任せるのは、事実の整理と文章の清書までです。**判断�
 - [介護記録・申し送りをAIで整える｜事実と所見を分ける型]({{ site.baseurl }}{% post_url 2026-10-20-ai-kaigo-kiroku-moushiokuri %})
 - [電話の伝言メモをAIで整える｜取り次ぎ漏れを防ぐ型]({{ site.baseurl }}{% post_url 2026-10-13-ai-denwa-dengon-memo %})
 - [会議メモからToDoをAIで抽出｜担当・期限つきの一覧に]({{ site.baseurl }}{% post_url 2026-10-16-ai-kaigi-todo-chushutsu %})
+- [介護施設から家族への連絡文をAIで書く｜様子の伝え方と例文]({{ site.baseurl }}{% post_url 2026-12-14-ai-kaigo-kazoku-renraku %}) — 介護施設でご家族に様子を伝える文章の型（変化→対応→お願い）を見たいときに
 
 ---
 

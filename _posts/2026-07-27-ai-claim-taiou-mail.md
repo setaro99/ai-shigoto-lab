@@ -67,6 +67,7 @@ AIが作った返信文はそのまま使えることが多いですが、顧客
 - [AIメール術 完全まとめ｜お詫び・断り・催促・英語まで]({{ '/mail-guide/' | relative_url }})
 - [納期遅延のお知らせメールをAIで書く｜例文とプロンプト]({{ site.baseurl }}{% post_url 2026-09-30-ai-nouki-chien-mail %})
 - [塾の保護者連絡・三者面談の準備をAIで｜伝え方の型]({{ site.baseurl }}{% post_url 2026-11-01-ai-juku-hogosha-mendan %})
+- [介護施設から家族への連絡文をAIで書く｜様子の伝え方と例文]({{ site.baseurl }}{% post_url 2026-12-14-ai-kaigo-kazoku-renraku %}) — 介護施設でご家族からのご要望に返信するときの型
 
 ---
 
