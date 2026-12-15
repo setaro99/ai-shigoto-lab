@@ -123,6 +123,7 @@ AIが出した要約は、あくまで下書きです。上司に伝える前に
 - [提出前の資料チェックをAIで｜誤字・数字ミスの見つけ方]({{ site.baseurl }}{% post_url 2026-10-09-ai-shiryo-misu-check %}) — 読む側ではなく、自分が作った資料を出す前の点検に
 - [月次報告のコメントをAIで書く｜数字の増減を説明する型]({{ site.baseurl }}{% post_url 2026-10-07-ai-getsuji-hokoku-comment %}) — 数字の動きを、上司に短く説明する型
 - [あいまいな指示をAIで整理｜上司への聞き返し方]({{ site.baseurl }}{% post_url 2026-10-06-ai-aimai-shiji-kikikaeshi %}) — 「要点だけ教えて」の「要点」が何か分からないときに
+- [資格試験の暗記をAIで手伝わせる｜一問一答と語呂合わせ]({{ site.baseurl }}{% post_url 2026-12-15-ai-shikaku-anki-ichimon-itto %}) — 要約ではなく、読んだ内容を覚えるための一問一答に変えたいときに
 
 ---
 
