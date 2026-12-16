@@ -36,6 +36,7 @@ description: "週報・日報、月次報告、出張報告書、ヒヤリハッ
 - [AI×広報・周知文 完全まとめ｜プレスリリース・社内報・住民向け案内まで]({{ '/koho-guide/' | relative_url }})
 - [AI×年末年始の仕事 完全まとめ｜休業案内・年末の挨拶・年賀状・新年の挨拶まで]({{ '/nenmatsu-guide/' | relative_url }})
 - [AI×年度末・新年度の仕事 完全まとめ｜評価・異動の挨拶・引き継ぎ・新人の受け入れまで]({{ '/nendomatsu-guide/' | relative_url }})
+- [AI×介護・看護・医療の記録と連絡 完全まとめ｜申し送り・家族への連絡・院内のお知らせまで]({{ '/iryo-kaigo-guide/' | relative_url }})
 
 ---
 

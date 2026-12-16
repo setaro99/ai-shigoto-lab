@@ -83,6 +83,7 @@ AIが作った案内文は読みやすく整っていますが、そのまま貼
 - [院内研修の案内文をAIで書く｜看護部向け周知のポイント]({{ site.baseurl }}{% post_url 2026-09-21-ai-innai-kenshu-annai %})
 - [薬局だよりをAIで書く｜院内掲示のお知らせ文とプロンプト]({{ site.baseurl }}{% post_url 2026-10-24-ai-yakkyoku-dayori %})
 - [士業事務所の相談予約案内文をAIで書く｜必要書類・当日の流れ]({{ site.baseurl }}{% post_url 2026-09-17-ai-shigyo-soudan-yoyaku-annai %}) — 予約・持ち物を伝える案内の応用
+- [AI×介護・看護・医療の記録と連絡 完全まとめ｜申し送り・家族への連絡・院内のお知らせまで]({{ '/iryo-kaigo-guide/' | relative_url }}) — 介護・看護・医療の現場の記録と連絡を場面別に
 
 ---
 

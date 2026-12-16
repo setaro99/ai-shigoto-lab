@@ -129,6 +129,7 @@ description: "毎月の施設だよりが「先月の行事報告」の羅列に
 - [介護施設から家族への連絡文をAIで書く｜様子の伝え方と例文]({{ site.baseurl }}{% post_url 2026-12-14-ai-kaigo-kazoku-renraku %}) — ご利用者お一人ずつの近況を伝えたいときに
 - [介護記録・申し送りをAIで整える｜事実と所見を分ける型]({{ site.baseurl }}{% post_url 2026-10-20-ai-kaigo-kiroku-moushiokuri %}) — おたよりの材料になる日々の記録を整えたいときに
 - [薬局だよりをAIで書く｜院内掲示のお知らせ文とプロンプト]({{ site.baseurl }}{% post_url 2026-10-24-ai-yakkyoku-dayori %}) — 季節の話題とお知らせを1枚にまとめる別の例として
+- [AI×介護・看護・医療の記録と連絡 完全まとめ｜申し送り・家族への連絡・院内のお知らせまで]({{ '/iryo-kaigo-guide/' | relative_url }}) — 介護・看護・医療の現場の記録と連絡を場面別に
 
 ---
 

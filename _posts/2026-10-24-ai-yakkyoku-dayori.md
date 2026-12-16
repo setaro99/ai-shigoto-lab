@@ -96,6 +96,8 @@ AIに入力する際は、**患者さんの氏名や処方内容など、個人�
 - [問い合わせ対応のFAQをAIで作る｜よくある質問と回答のまとめ方]({{ site.baseurl }}{% post_url 2026-09-11-ai-faq-sakusei %})
 - [社内アナウンス文をAIで書く｜迷わない定型文とプロンプト]({{ site.baseurl }}{% post_url 2026-08-10-ai-shanai-announce %})
 - [保育園の連絡帳をAIで書く｜その日の様子を伝える一言の型]({{ site.baseurl }}{% post_url 2026-10-29-ai-hoikuen-renrakucho %})
+- [AI×介護・看護・医療の記録と連絡 完全まとめ｜申し送り・家族への連絡・院内のお知らせまで]({{ '/iryo-kaigo-guide/' | relative_url }}) — 介護・看護・医療の現場の記録と連絡を場面別に
+- [介護施設のおたより・行事案内をAIで書く｜家族向けの型]({{ site.baseurl }}{% post_url 2026-12-16-ai-kaigo-otayori-gyoji-annai %}) — 季節の話題とお願いを1枚にまとめる、介護施設のおたよりの例
 
 ---
 

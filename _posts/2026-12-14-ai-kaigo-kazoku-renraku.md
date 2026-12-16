@@ -122,6 +122,8 @@ description: "「お元気に過ごされています」だけの近況報告に
 - [介護記録・申し送りをAIで整える｜事実と所見を分ける型]({{ site.baseurl }}{% post_url 2026-10-20-ai-kaigo-kiroku-moushiokuri %}) — 連絡文の材料になる日々の記録を整えたいときに
 - [保育園の連絡帳をAIで書く｜その日の様子を伝える一言の型]({{ site.baseurl }}{% post_url 2026-10-29-ai-hoikuen-renrakucho %}) — 「様子を伝える一言」の考え方をもう少し知りたいときに
 - [ビジネスメールの敬語をAIでチェック｜二重敬語の直し方]({{ site.baseurl }}{% post_url 2026-10-04-ai-keigo-check %}) — ご家族への文面の言葉づかいが気になるときに
+- [AI×介護・看護・医療の記録と連絡 完全まとめ｜申し送り・家族への連絡・院内のお知らせまで]({{ '/iryo-kaigo-guide/' | relative_url }}) — 介護・看護・医療の現場の記録と連絡を場面別に
+- [介護施設のおたより・行事案内をAIで書く｜家族向けの型]({{ site.baseurl }}{% post_url 2026-12-16-ai-kaigo-otayori-gyoji-annai %}) — お一人ずつの連絡ではなく、施設全体からご家族へ配るおたよりや行事案内を書くときに
 
 ---
 

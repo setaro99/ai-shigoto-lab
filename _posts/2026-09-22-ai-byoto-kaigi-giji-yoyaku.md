@@ -86,6 +86,7 @@ AIが整理した議事録は形として読みやすくなりますが、配布
 - [会議のアジェンダをAIで作る｜時間配分つきテンプレ]({{ site.baseurl }}{% post_url 2026-07-19-ai-kaigi-agenda %})
 - [介護記録・申し送りをAIで整える｜事実と所見を分ける型]({{ site.baseurl }}{% post_url 2026-10-20-ai-kaigo-kiroku-moushiokuri %})
 - [看護師の申し送りをAIで整える｜観察と報告を分けて1分で伝える型]({{ site.baseurl }}{% post_url 2026-12-10-ai-kango-moushiokuri-seiri %}) — 勤務交代の申し送りメモを整えるときに
+- [AI×介護・看護・医療の記録と連絡 完全まとめ｜申し送り・家族への連絡・院内のお知らせまで]({{ '/iryo-kaigo-guide/' | relative_url }}) — 介護・看護・医療の現場の記録と連絡を場面別に
 
 ---
 
