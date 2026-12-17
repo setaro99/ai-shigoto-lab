@@ -128,6 +128,7 @@ AIが出す順番は、あくまで「判断の叩き台」です。上司の指
 - [上司への相談をAIで整理｜伝わる切り出し方と型]({{ site.baseurl }}{% post_url 2026-11-18-ai-joshi-soudan %})
 - [目標設定シートをAIで書く｜事務職の例文とプロンプト]({{ site.baseurl }}{% post_url 2026-11-22-ai-mokuhyo-settei-sheet %})
 - [資格試験の間違いノートをAIで作る｜過去問の復習の型]({{ site.baseurl }}{% post_url 2026-12-13-ai-shikaku-machigai-note %}) — 短い勉強時間で過去問の復習を回したいときに
+- [資格の勉強が止まったらAIで立て直す｜再開の計画と型]({{ site.baseurl }}{% post_url 2026-12-17-ai-shikaku-benkyou-saikai %}) — 仕事が落ち着いたあと、止まっていた資格の勉強を再開するときに
 
 ---
 

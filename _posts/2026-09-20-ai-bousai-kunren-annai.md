@@ -93,4 +93,4 @@ AIが作った案内文は整っていますが、社内に一斉配信する前
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HBN9MMKL">Amazonで見る →</a>
 
-プロンプトの基本の型を学べる『プロンプトの型図鑑』、メール文面に強い『AI議事録・メール術』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+プロンプトの基本の型を学べる[『プロンプトの型図鑑』]({{ '/books/' | relative_url }}#prompt)、メール文面に強い[『AI議事録・メール術』]({{ '/books/' | relative_url }}#mail)もあります → **[本の一覧]({{ '/books/' | relative_url }})**

@@ -134,6 +134,7 @@ description: "「数字で書けと言われても、事務の仕事は数字に
 - [資格試験の間違いノートをAIで作る｜過去問の復習の型]({{ site.baseurl }}{% post_url 2026-12-13-ai-shikaku-machigai-note %}) — 資格取得の目標に向けて、過去問の復習を進めるときに
 - [AI×年度末・新年度の仕事 完全まとめ｜評価・異動の挨拶・引き継ぎ・新人の受け入れまで]({{ '/nendomatsu-guide/' | relative_url }}) — 年度の変わり目に重なる文書を場面別に
 - [資格試験の暗記をAIで手伝わせる｜一問一答と語呂合わせ]({{ site.baseurl }}{% post_url 2026-12-15-ai-shikaku-anki-ichimon-itto %}) — 資格取得の目標に向けて、用語や数字の暗記をすき間時間で進めるときに
+- [資格の勉強が止まったらAIで立て直す｜再開の計画と型]({{ site.baseurl }}{% post_url 2026-12-17-ai-shikaku-benkyou-saikai %}) — 資格取得の目標を立てたものの、勉強が止まってしまったときに
 
 ---
 

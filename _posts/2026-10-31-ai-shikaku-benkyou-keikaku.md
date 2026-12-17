@@ -123,6 +123,7 @@ AIは、表やカレンダー風の一覧に整えるのが得意です。逆に
 - [転職面接の想定問答をAIで練習｜答えが浅くなる原因と回答づくりのプロンプト]({{ site.baseurl }}{% post_url 2026-11-11-ai-tenshoku-mensetsu-taiou %}) — 資格を転職活動で話す準備をしたいときに
 - [資格試験の間違いノートをAIで作る｜過去問の復習の型]({{ site.baseurl }}{% post_url 2026-12-13-ai-shikaku-machigai-note %}) — 計画に組み込んだ「解き直しの日」に使う間違いノートを作るときに
 - [資格試験の暗記をAIで手伝わせる｜一問一答と語呂合わせ]({{ site.baseurl }}{% post_url 2026-12-15-ai-shikaku-anki-ichimon-itto %}) — 計画に入れた暗記の時間を、一問一答カードと語呂合わせで回したいときに
+- [資格の勉強が止まったらAIで立て直す｜再開の計画と型]({{ site.baseurl }}{% post_url 2026-12-17-ai-shikaku-benkyou-saikai %}) — 繁忙期や体調不良で勉強が数週間止まり、計画の続きに戻れないときに
 
 ## まとめ
 

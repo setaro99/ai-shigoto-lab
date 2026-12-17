@@ -123,6 +123,7 @@ AIは、バラバラなメモを決まった形の表に整えたり、論点ご
 - [仕事の優先順位をAIで整理｜やることが多すぎる朝の対処法]({{ site.baseurl }}{% post_url 2026-10-05-ai-yusen-junni-todo %}) — 仕事と勉強の時間配分に迷ったときに
 - [研修報告書をAIで書く｜感想文で終わらない書き方と型]({{ site.baseurl }}{% post_url 2026-11-11-ai-kenshu-hokokusho %}) — 学んだことを職場向けにまとめたいときに
 - [資格試験の暗記をAIで手伝わせる｜一問一答と語呂合わせ]({{ site.baseurl }}{% post_url 2026-12-15-ai-shikaku-anki-ichimon-itto %}) — 間違いノートに残った用語や数字を、一問一答で覚え直したいときに
+- [資格の勉強が止まったらAIで立て直す｜再開の計画と型]({{ site.baseurl }}{% post_url 2026-12-17-ai-shikaku-benkyou-saikai %}) — しばらく勉強が止まっていて、過去問に戻る前に助走から始めたいときに
 
 ---
 

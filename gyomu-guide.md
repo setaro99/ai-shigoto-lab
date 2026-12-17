@@ -40,6 +40,7 @@ description: "週報・引き継ぎ書・社内アナウンス・送別会案内
 - [資格試験の勉強計画をAIで作る｜社会人の学習スケジュール]({{ site.baseurl }}{% post_url 2026-10-31-ai-shikaku-benkyou-keikaku %}) — 理想の一日ではなく、実際に使える時間から試験日まで逆算する計画
 - [資格試験の間違いノートをAIで作る｜過去問の復習の型]({{ site.baseurl }}{% post_url 2026-12-13-ai-shikaku-machigai-note %}) — 間違えた理由を3つに分けて記録し、解き直しの日まで決めるノート
 - [資格試験の暗記をAIで手伝わせる｜一問一答と語呂合わせ]({{ site.baseurl }}{% post_url 2026-12-15-ai-shikaku-anki-ichimon-itto %}) — 自分の要点メモを一問一答カードにし、覚えにくい数字だけ語呂合わせを作る
+- [資格の勉強が止まったらAIで立て直す｜再開の計画と型]({{ site.baseurl }}{% post_url 2026-12-17-ai-shikaku-benkyou-saikai %}) — 勉強が数週間止まったとき、止まった理由と忘れ具合を確かめ、2週間の助走メニューから再開する
 
 ## 人前で話す
 

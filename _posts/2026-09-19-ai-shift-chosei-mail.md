@@ -100,4 +100,4 @@ AIが作った依頼文はそのまま使えることが多いですが、送信
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HFP5F1Q8">Amazonで見る →</a>
 
-社外向けメールの型を幅広く学べる『AI議事録・メール術』、プロンプトの基本を学べる『プロンプトの型図鑑』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+社外向けメールの型を幅広く学べる[『AI議事録・メール術』]({{ '/books/' | relative_url }}#mail)、プロンプトの基本を学べる[『プロンプトの型図鑑』]({{ '/books/' | relative_url }}#prompt)もあります → **[本の一覧]({{ '/books/' | relative_url }})**

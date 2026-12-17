@@ -93,5 +93,5 @@ AIが作った文章は整っていますが、提出する前に必ず次の3�
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HG4TG1PS">Amazonで見る →</a>
 
-プロンプトの基本の型を学べる『プロンプトの型図鑑』、面接評価や採用文書に強い人事向けの記事もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+プロンプトの基本の型を学べる[『プロンプトの型図鑑』]({{ '/books/' | relative_url }}#prompt)、面接評価や採用文書に強い人事向けの記事もあります → **[本の一覧]({{ '/books/' | relative_url }})**
 </content>
