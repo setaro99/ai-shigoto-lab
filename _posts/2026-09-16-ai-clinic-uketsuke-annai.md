@@ -91,4 +91,4 @@ AIが作った案内文は読みやすく整っていますが、そのまま貼
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HDQY651T">Amazonで見る →</a>
 
-職種を問わず使える『プロンプトの型図鑑』、士業事務所向けの『士業事務所のためのAI事務効率化』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+職種を問わず使える[『プロンプトの型図鑑』]({{ '/books/' | relative_url }}#prompt)、士業事務所向けの[『士業事務所のためのAI事務効率化』]({{ '/books/' | relative_url }}#shigyo)もあります → **[本の一覧]({{ '/books/' | relative_url }})**

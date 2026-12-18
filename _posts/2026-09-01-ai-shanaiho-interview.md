@@ -88,4 +88,4 @@ AIが作った下書きは読み物として自然に整っていますが、社
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HDR1NXCN">Amazonで見る →</a>
 
-会議やメールでの言葉選びに悩む人向けの『AI議事録・メール術』、資料作成が多い人向けの本もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+会議やメールでの言葉選びに悩む人向けの[『AI議事録・メール術』]({{ '/books/' | relative_url }}#mail)、資料作成が多い人向けの本もあります → **[本の一覧]({{ '/books/' | relative_url }})**

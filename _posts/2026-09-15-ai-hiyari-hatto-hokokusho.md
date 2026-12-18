@@ -93,6 +93,7 @@ AIが作った報告書は読みやすい形に整っていますが、そのま
 - [介護施設から家族への連絡文をAIで書く｜様子の伝え方と例文]({{ site.baseurl }}{% post_url 2026-12-14-ai-kaigo-kazoku-renraku %}) — 施設内で確認した事実をもとに、ご家族へ変化を連絡するときに
 - [ドライバーへの配送指示をAIで整える｜伝達ミスを防ぐ型]({{ site.baseurl }}{% post_url 2026-11-04-ai-driver-haiso-shiji %})
 - [看護師の申し送りをAIで整える｜観察と報告を分けて1分で伝える型]({{ site.baseurl }}{% post_url 2026-12-10-ai-kango-moushiokuri-seiri %}) — 日々の申し送りで、事実と引き継ぎ事項を分けて伝えるときに
+- [介護のヒヤリハット報告書をAIで整える｜時系列と再発防止]({{ site.baseurl }}{% post_url 2026-12-18-ai-kaigo-hiyari-hatto %}) — 介護施設での転倒・誤薬などのヒヤリハットを、時系列と4つの視点で整理したいときに
 
 ---
 
@@ -100,4 +101,4 @@ AIが作った報告書は読みやすい形に整っていますが、そのま
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HH747JXB">Amazonで見る →</a>
 
-職種を問わず使える『プロンプトの型図鑑』、報告メールや議事録をまとめた『AI議事録・メール術』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+職種を問わず使える[『プロンプトの型図鑑』]({{ '/books/' | relative_url }}#prompt)、報告メールや議事録をまとめた[『AI議事録・メール術』]({{ '/books/' | relative_url }}#mail)もあります → **[本の一覧]({{ '/books/' | relative_url }})**

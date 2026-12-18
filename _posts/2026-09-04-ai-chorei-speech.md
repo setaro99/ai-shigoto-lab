@@ -70,4 +70,4 @@ AIが作った原稿はそのまま話せる完成度ですが、人前で話す
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HDR1NXCN">Amazonで見る →</a>
 
-メール特化の『AI議事録・メール術』、新社会人向けの『新社会人のためのAIビジネスマナー相談室』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+メール特化の[『AI議事録・メール術』]({{ '/books/' | relative_url }}#mail)、新社会人向けの[『新社会人のためのAIビジネスマナー相談室』]({{ '/books/' | relative_url }}#shinshakaijin)もあります → **[本の一覧]({{ '/books/' | relative_url }})**

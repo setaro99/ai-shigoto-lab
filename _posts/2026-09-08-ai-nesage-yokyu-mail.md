@@ -77,4 +77,4 @@ AIの返信文はそのまま送れそうに見えても、社外に出す前に
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0H532X5Q3">Amazonで見る →</a>
 
-言葉選びに悩む場面を広く扱う『AI議事録・メール術』、職種を問わず使える『プロンプトの型図鑑』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+言葉選びに悩む場面を広く扱う[『AI議事録・メール術』]({{ '/books/' | relative_url }}#mail)、職種を問わず使える[『プロンプトの型図鑑』]({{ '/books/' | relative_url }}#prompt)もあります → **[本の一覧]({{ '/books/' | relative_url }})**
