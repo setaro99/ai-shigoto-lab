@@ -105,6 +105,7 @@ AIが作った文面はそのまま使えることが多いですが、送信前
 - [お悔やみメールをAIで書く｜訃報を受けた際の例文とプロンプト]({{ site.baseurl }}{% post_url 2026-09-09-ai-okuyami-mail %})
 - [お祝いメールをAIで書く｜昇進・開業の例文とプロンプト]({{ site.baseurl }}{% post_url 2026-11-05-ai-oiwai-mail %})
 - [後任の挨拶メールをAIで書く｜担当引き継ぎ時の例文]({{ site.baseurl }}{% post_url 2026-11-17-ai-kounin-aisatsu-mail %})
+- [着任の挨拶をAIで書く｜異動先の社内メールと朝礼の一言]({{ site.baseurl }}{% post_url 2026-12-19-ai-chakunin-aisatsu %}) — 転職先や異動先で、最初の挨拶メールを送るときに
 - [寄せ書きのメッセージをAIで考える｜退職・異動の例文]({{ site.baseurl }}{% post_url 2026-11-27-ai-yosegaki-message %})
 - [AI×年度末・新年度の仕事 完全まとめ｜評価・異動の挨拶・引き継ぎ・新人の受け入れまで]({{ '/nendomatsu-guide/' | relative_url }}) — 年度の変わり目に重なる文書を場面別に
 

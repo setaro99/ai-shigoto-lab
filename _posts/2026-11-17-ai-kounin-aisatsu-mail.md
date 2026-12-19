@@ -111,6 +111,7 @@ AIの下書きはそのまま送らず、次の点だけは自分の目で確認
 - [メールの件名をAIで改善｜開封されやすい書き方とプロンプト]({{ site.baseurl }}{% post_url 2026-10-17-ai-mail-kenmei %})
 - [育休・産休前の挨拶文をAIで書く｜例文とプロンプト]({{ site.baseurl }}{% post_url 2026-08-28-ai-ikukyu-sankyu-aisatsu %}) — 前任者が育休・産休に入る場合の挨拶に
 - [紹介メールをAIで書く｜人をつなぐ例文と型]({{ site.baseurl }}{% post_url 2026-12-11-ai-shokai-mail %}) — 取引先に別の担当者や知人を紹介するときに
+- [着任の挨拶をAIで書く｜異動先の社内メールと朝礼の一言]({{ site.baseurl }}{% post_url 2026-12-19-ai-chakunin-aisatsu %}) — 取引先ではなく、異動先の社内メンバーへ最初の挨拶をするときに
 - [AI×年度末・新年度の仕事 完全まとめ｜評価・異動の挨拶・引き継ぎ・新人の受け入れまで]({{ '/nendomatsu-guide/' | relative_url }}) — 年度の変わり目に重なる文書を場面別に
 
 ---

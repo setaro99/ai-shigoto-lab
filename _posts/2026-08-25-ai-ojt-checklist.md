@@ -74,4 +74,4 @@ OJTチェックリストが作りにくいのは、教える内容が頭にな�
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HDR1NXCN">Amazonで見る →</a>
 
-新人・若手社員向けの『新社会人のためのAIビジネスマナー相談室』、メール・議事録特化の『AI議事録・メール術』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+新人・若手社員向けの[『新社会人のためのAIビジネスマナー相談室』]({{ '/books/' | relative_url }}#shinshakaijin)、メール・議事録特化の[『AI議事録・メール術』]({{ '/books/' | relative_url }}#mail)もあります → **[本の一覧]({{ '/books/' | relative_url }})**

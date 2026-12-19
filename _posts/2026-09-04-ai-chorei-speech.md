@@ -62,6 +62,7 @@ AIが作った原稿はそのまま話せる完成度ですが、人前で話す
 - [新人研修のOJTチェックリストをAIで作る｜教える側の時短]({{ site.baseurl }}{% post_url 2026-08-25-ai-ojt-checklist %})
 - [忘年会の挨拶をAIで作る｜乾杯・締めの一言の例文]({{ site.baseurl }}{% post_url 2026-11-14-ai-bonenkai-aisatsu %})
 - [会議の司会をAIで準備｜進行台本と声かけの例文]({{ site.baseurl }}{% post_url 2026-11-29-ai-kaigi-shikai-daihon %}) — スピーチではなく、会議の進行役を任されたときに
+- [着任の挨拶をAIで書く｜異動先の社内メールと朝礼の一言]({{ site.baseurl }}{% post_url 2026-12-19-ai-chakunin-aisatsu %}) — 異動して最初の朝礼で、30秒の自己紹介をするときに
 - [AI×事務作業 完全まとめ｜週報・引き継ぎ・社内文書まで]({{ '/gyomu-guide/' | relative_url }})
 
 ---
