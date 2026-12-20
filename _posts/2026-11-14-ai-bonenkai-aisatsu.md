@@ -105,6 +105,7 @@ AIの原稿はそのまま読むと、きれいすぎて「読み上げている
 - [ビジネス年賀状の文面をAIで作る｜添え書きの例文]({{ site.baseurl }}{% post_url 2026-11-15-ai-nengajo-soegaki %})
 - [プレゼン原稿をAIで作る｜スライドの箇条書きを話し言葉に]({{ site.baseurl }}{% post_url 2026-08-03-ai-presen-genko %})
 - [表彰状・感謝状をAIで書く｜文例とプロンプト]({{ site.baseurl }}{% post_url 2026-08-18-ai-hyoshojo-kanshajo %})
+- [歓迎会の挨拶をAIで作る｜新人・異動者を迎える乾杯と一言]({{ site.baseurl }}{% post_url 2026-12-20-ai-kangeikai-aisatsu %}) — 年度初めの歓迎会で、新人・異動者を迎える挨拶を頼まれたときに
 - [オフィス大掃除の案内文と分担表をAIで作る手順]({{ site.baseurl }}{% post_url 2026-11-24-ai-osoji-annai-buntanhyo %}) — 年末のもう一つの幹事仕事に
 - [AI×年末年始の仕事 完全まとめ｜休業案内・年末の挨拶・年賀状・新年の挨拶まで]({{ '/nenmatsu-guide/' | relative_url }})
 - [忘年会のお礼メールをAIで書く｜上司・取引先への例文]({{ site.baseurl }}{% post_url 2026-12-10-ai-bonenkai-orei-mail %}) — 会の翌朝、上司や取引先・幹事へお礼を送るときに

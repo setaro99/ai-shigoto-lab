@@ -96,6 +96,7 @@ AIの案内文はほぼそのまま使える完成度ですが、社内に一斉
 - [AI×事務作業 完全まとめ｜週報・引き継ぎ・社内文書まで]({{ '/gyomu-guide/' | relative_url }})
 - [Slack・Teamsの文面をAIで整える｜メールより気軽に]({{ site.baseurl }}{% post_url 2026-08-21-ai-shanai-chat-message %})
 - [寄せ書きのメッセージをAIで考える｜退職・異動の例文]({{ site.baseurl }}{% post_url 2026-11-27-ai-yosegaki-message %})
+- [歓迎会の挨拶をAIで作る｜新人・異動者を迎える乾杯と一言]({{ site.baseurl }}{% post_url 2026-12-20-ai-kangeikai-aisatsu %}) — 歓迎会の乾杯や歓迎の言葉を頼まれたときに
 - [着任の挨拶をAIで書く｜異動先の社内メールと朝礼の一言]({{ site.baseurl }}{% post_url 2026-12-19-ai-chakunin-aisatsu %}) — 歓迎会で迎えられる側として、着任の挨拶を準備するときに
 - [AI×年度末・新年度の仕事 完全まとめ｜評価・異動の挨拶・引き継ぎ・新人の受け入れまで]({{ '/nendomatsu-guide/' | relative_url }}) — 年度の変わり目に重なる文書を場面別に
 
@@ -105,4 +106,4 @@ AIの案内文はほぼそのまま使える完成度ですが、社内に一斉
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HDR1NXCN">Amazonで見る →</a>
 
-メール特化の『AI議事録・メール術』、新社会人向けの『新社会人のためのAIビジネスマナー相談室』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+メール特化の[『AI議事録・メール術』]({{ '/books/' | relative_url }}#mail)、新社会人向けの[『新社会人のためのAIビジネスマナー相談室』]({{ '/books/' | relative_url }}#shinshakaijin)もあります → **[本の一覧]({{ '/books/' | relative_url }})**

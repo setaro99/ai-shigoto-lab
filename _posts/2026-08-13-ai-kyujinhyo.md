@@ -82,4 +82,4 @@ AIが作った求人票はそのまま公開できる完成度ですが、公開
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HDR1NXCN">Amazonで見る →</a>
 
-面接や評価での言葉選びに悩む人向けの『AI議事録・メール術』、経理・総務の実務に特化した『経理・総務のAI活用大全』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+面接や評価での言葉選びに悩む人向けの[『AI議事録・メール術』]({{ '/books/' | relative_url }}#mail)、経理・総務の実務に特化した[『経理・総務のAI活用大全』]({{ '/books/' | relative_url }}#keiri-soumu)もあります → **[本の一覧]({{ '/books/' | relative_url }})**

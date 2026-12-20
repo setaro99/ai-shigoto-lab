@@ -82,4 +82,4 @@ AIが作ったプレスリリースはそのまま配信できる完成度に見
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HDR1NXCN">Amazonで見る →</a>
 
-会議やメールでの言葉選びに悩む人向けの『AI議事録・メール術』、個人事業主・フリーランス向けの『個人事業主のためのAI事務所化計画』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+会議やメールでの言葉選びに悩む人向けの[『AI議事録・メール術』]({{ '/books/' | relative_url }}#mail)、個人事業主・フリーランス向けの[『個人事業主のためのAI事務所化計画』]({{ '/books/' | relative_url }}#kojin-jigyo)もあります → **[本の一覧]({{ '/books/' | relative_url }})**
