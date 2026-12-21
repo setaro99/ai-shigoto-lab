@@ -83,4 +83,4 @@ AIが作った原稿はよく整っていますが、話す前に次の3点は�
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HDR1NXCN">Amazonで見る →</a>
 
-メール・議事録特化の『AI議事録・メール術』、Excel特化の『ExcelをAIに書かせる本』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+メール・議事録特化の[『AI議事録・メール術』]({{ '/books/' | relative_url }}#mail)、Excel特化の[『ExcelをAIに書かせる本』]({{ '/books/' | relative_url }}#excel)もあります → **[本の一覧]({{ '/books/' | relative_url }})**

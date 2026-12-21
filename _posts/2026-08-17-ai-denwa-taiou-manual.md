@@ -85,6 +85,7 @@ AIが作った台本は自然な言い回しになっていることが多いで
 - [社内アナウンス文をAIで書く｜迷わない定型文とプロンプト]({{ site.baseurl }}{% post_url 2026-08-10-ai-shanai-announce %})
 - [1on1のフィードバックメモをAIで整理｜例文とプロンプト]({{ site.baseurl }}{% post_url 2026-08-09-ai-1on1-feedback-memo %})
 - [電話の伝言メモをAIで整える｜取り次ぎ漏れを防ぐ型]({{ site.baseurl }}{% post_url 2026-10-13-ai-denwa-dengon-memo %})
+- [新入社員の自己紹介をAIで考える｜配属初日の1分スピーチ]({{ site.baseurl }}{% post_url 2026-12-21-ai-shinnyu-shain-jikoshokai %}) — 新人本人が、配属初日の朝礼で話す1分の自己紹介を準備するときに
 - [問い合わせ対応のFAQをAIで作る｜よくある質問と回答のまとめ方]({{ site.baseurl }}{% post_url 2026-09-11-ai-faq-sakusei %})
 - [AI×年度末・新年度の仕事 完全まとめ｜評価・異動の挨拶・引き継ぎ・新人の受け入れまで]({{ '/nendomatsu-guide/' | relative_url }}) — 年度の変わり目に重なる文書を場面別に
 

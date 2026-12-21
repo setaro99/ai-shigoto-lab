@@ -116,4 +116,4 @@ AIが作った文面はそのまま使えることが多いですが、送信前
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0H92BMX67">Amazonで見る →</a>
 
-職種を問わず使える『プロンプトの型図鑑』、引き継ぎ関連にも役立つ『経理・総務のAI活用大全』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+職種を問わず使える[『プロンプトの型図鑑』]({{ '/books/' | relative_url }}#prompt)、引き継ぎ関連にも役立つ[『経理・総務のAI活用大全』]({{ '/books/' | relative_url }}#keiri-soumu)もあります → **[本の一覧]({{ '/books/' | relative_url }})**
