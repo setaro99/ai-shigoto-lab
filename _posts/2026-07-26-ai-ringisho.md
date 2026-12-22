@@ -81,4 +81,4 @@ AIが作った稟議書はそのまま提出できる完成度になっている
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HBN9MMKL">Amazonで見る →</a>
 
-メール・議事録特化の『AI議事録・メール術』、Excel特化の『ExcelをAIに書かせる本』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+メール・議事録特化の[『AI議事録・メール術』]({{ '/books/' | relative_url }}#mail)、Excel特化の[『ExcelをAIに書かせる本』]({{ '/books/' | relative_url }}#excel)もあります → **[本の一覧]({{ '/books/' | relative_url }})**

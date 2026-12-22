@@ -86,4 +86,4 @@ AIが作った文面はそのまま使えることが多いですが、社外に
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0H532X5Q3">Amazonで見る →</a>
 
-メール全般に使える『AI議事録・メール術』、経理・総務向けの『経理・総務のAI活用大全』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+メール全般に使える[『AI議事録・メール術』]({{ '/books/' | relative_url }}#mail)、経理・総務向けの[『経理・総務のAI活用大全』]({{ '/books/' | relative_url }}#keiri-soumu)もあります → **[本の一覧]({{ '/books/' | relative_url }})**

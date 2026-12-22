@@ -79,6 +79,7 @@ AIが整えた引き継ぎ書は読みやすくても、提出する前に次の
 ## あわせて読みたい
 
 - [AIで作る業務マニュアル｜質問に答えるだけで完成]({{ site.baseurl }}{% post_url 2026-07-16-ai-gyomu-manual %})
+- [異動の内示が出たらAIで仕事を棚卸し｜発令までの段取り表]({{ site.baseurl }}{% post_url 2026-12-22-ai-ido-naiji-tanaoroshi %}) — 引き継ぎ書を書く前に、持ち仕事を洗い出して渡す順番を決めたいときに
 - [週報・日報をAIで書く｜箇条書きから5分で提出用に]({{ site.baseurl }}{% post_url 2026-07-22-ai-shuuhou-nippou %})
 - [稟議書をAIで書く｜承認されやすい構成とプロンプト]({{ site.baseurl }}{% post_url 2026-07-26-ai-ringisho %})
 - [AI×事務作業 完全まとめ｜週報・引き継ぎ・社内文書まで]({{ '/gyomu-guide/' | relative_url }})

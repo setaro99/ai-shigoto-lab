@@ -97,6 +97,7 @@ description: "異動先で送る着任の挨拶メールと、朝礼や初日に
 ## あわせて読みたい
 
 - [異動・転勤の挨拶メールをAIで書く｜例文とプロンプト]({{ site.baseurl }}{% post_url 2026-08-05-ai-ido-tenkin-aisatsu-mail %}) — 送り出してくれる前の部署と、取引先への挨拶を書くときに
+- [異動の内示が出たらAIで仕事を棚卸し｜発令までの段取り表]({{ site.baseurl }}{% post_url 2026-12-22-ai-ido-naiji-tanaoroshi %}) — 着任の前に、いまの部署の仕事を整理しておきたいときに
 - [後任の挨拶メールをAIで書く｜担当引き継ぎ時の例文]({{ site.baseurl }}{% post_url 2026-11-17-ai-kounin-aisatsu-mail %}) — 異動先で前任者から取引先を引き継いだときに
 - [朝礼スピーチをAIで作る｜1分・3分で使える例文とプロンプト]({{ site.baseurl }}{% post_url 2026-09-04-ai-chorei-speech %}) — 着任後、朝礼の当番が回ってきたときに
 - [歓迎会の挨拶をAIで作る｜新人・異動者を迎える乾杯と一言]({{ site.baseurl }}{% post_url 2026-12-20-ai-kangeikai-aisatsu %}) — 着任後の歓迎会で、迎えられる側の返礼の一言を用意するときに

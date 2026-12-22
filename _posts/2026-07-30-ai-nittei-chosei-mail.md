@@ -102,4 +102,4 @@ AIが作った文面はそのまま使えることが多いですが、送信前
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0H92BMX67">Amazonで見る →</a>
 
-職種を問わず使える『プロンプトの型図鑑』、会議の議事録作成にも役立つ内容もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+職種を問わず使える[『プロンプトの型図鑑』]({{ '/books/' | relative_url }}#prompt)、会議の議事録作成にも役立つ内容もあります → **[本の一覧]({{ '/books/' | relative_url }})**

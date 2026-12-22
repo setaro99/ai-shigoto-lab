@@ -92,4 +92,4 @@ AIが作った報告書は形として整っていますが、提出前に次の
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HDR1NXCN">Amazonで見る →</a>
 
-メールの言葉選びに悩む人向けの『AI議事録・メール術』、Excel特化の『ExcelをAIに書かせる本』もあります → **[本の一覧]({{ '/books/' | relative_url }})**
+メールの言葉選びに悩む人向けの[『AI議事録・メール術』]({{ '/books/' | relative_url }}#mail)、Excel特化の[『ExcelをAIに書かせる本』]({{ '/books/' | relative_url }}#excel)もあります → **[本の一覧]({{ '/books/' | relative_url }})**
