@@ -130,6 +130,7 @@ AIが整えた文面は、そのまま使う前に次の点を確認してくだ
 - [異動の内示が出たらAIで仕事を棚卸し｜発令までの段取り表]({{ site.baseurl }}{% post_url 2026-12-22-ai-ido-naiji-tanaoroshi %}) — 異動の前に、終わらせる仕事とやめたい仕事を上司に相談するときに
 - [目標設定シートをAIで書く｜事務職の例文とプロンプト]({{ site.baseurl }}{% post_url 2026-11-22-ai-mokuhyo-settei-sheet %})
 - [有給休暇の申請理由をAIで書く｜角が立たない一言とプロンプト]({{ site.baseurl }}{% post_url 2026-08-29-ai-yukyu-shinsei-riyuu %})
+- [最終出社日までの段取りをAIで整理｜有給消化と引き継ぎの連絡]({{ site.baseurl }}{% post_url 2026-12-23-ai-saishu-shusshabi-dandori %}) — 退職日までの有給と引き継ぎの日程を、案を2つ用意して相談するときに
 - [長い資料をAIで要約する｜上司に3行で伝える手順]({{ site.baseurl }}{% post_url 2026-11-25-ai-shiryo-youyaku %}) — 相談の前に、関係する資料の要点を整理しておきたいときに
 - [業務改善提案書をAIで書く｜事務職の例文と型]({{ site.baseurl }}{% post_url 2026-11-28-ai-gyomu-kaizen-teiansho %}) — 相談で感触を得た改善案を、提案書の形にするときに
 - [メール転送の一言をAIで書く｜上司・社外への例文と型]({{ site.baseurl }}{% post_url 2026-12-03-ai-mail-tensou-hitokoto %}) — 口頭ではなく、届いたメールを転送して判断を仰ぐときに

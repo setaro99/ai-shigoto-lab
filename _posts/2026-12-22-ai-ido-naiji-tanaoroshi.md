@@ -133,6 +133,7 @@ C. やめる・やり方を変えることを上司に相談する
 
 - [引き継ぎ書をAIで10分｜抜け漏れを防ぐコツ]({{ site.baseurl }}{% post_url 2026-07-21-ai-hikitsugisho %}) — 棚卸しのあと、後任に渡す書類を作るときに
 - [AIで作る業務マニュアル｜質問に答えるだけで完成]({{ site.baseurl }}{% post_url 2026-07-16-ai-gyomu-manual %}) — 手順書がない仕事が見つかったときに
+- [最終出社日までの段取りをAIで整理｜有給消化と引き継ぎの連絡]({{ site.baseurl }}{% post_url 2026-12-23-ai-saishu-shusshabi-dandori %}) — 異動ではなく退職で、有給消化も含めて予定を組むときに
 - [上司への相談をAIで整理｜伝わる切り出し方と型]({{ site.baseurl }}{% post_url 2026-11-18-ai-joshi-soudan %}) — 収まらない仕事や、やめたい仕事を相談するときに
 - [異動・転勤の挨拶メールをAIで書く｜例文とプロンプト]({{ site.baseurl }}{% post_url 2026-08-05-ai-ido-tenkin-aisatsu-mail %}) — 公表後、社内や取引先に挨拶するときに
 - [着任の挨拶をAIで書く｜異動先の社内メールと朝礼の一言]({{ site.baseurl }}{% post_url 2026-12-19-ai-chakunin-aisatsu %}) — 新しい部署での初日に備えるときに
