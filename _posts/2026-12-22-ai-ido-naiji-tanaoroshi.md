@@ -136,6 +136,7 @@ C. やめる・やり方を変えることを上司に相談する
 - [最終出社日までの段取りをAIで整理｜有給消化と引き継ぎの連絡]({{ site.baseurl }}{% post_url 2026-12-23-ai-saishu-shusshabi-dandori %}) — 異動ではなく退職で、有給消化も含めて予定を組むときに
 - [上司への相談をAIで整理｜伝わる切り出し方と型]({{ site.baseurl }}{% post_url 2026-11-18-ai-joshi-soudan %}) — 収まらない仕事や、やめたい仕事を相談するときに
 - [異動・転勤の挨拶メールをAIで書く｜例文とプロンプト]({{ site.baseurl }}{% post_url 2026-08-05-ai-ido-tenkin-aisatsu-mail %}) — 公表後、社内や取引先に挨拶するときに
+- [新年度の担当者変更のお知らせをAIで書く｜取引先への一斉連絡]({{ site.baseurl }}{% post_url 2026-12-24-ai-tantosha-henko-oshirase %}) — 公表後、課の担当替えを取引先へまとめて知らせる係になったときに
 - [着任の挨拶をAIで書く｜異動先の社内メールと朝礼の一言]({{ site.baseurl }}{% post_url 2026-12-19-ai-chakunin-aisatsu %}) — 新しい部署での初日に備えるときに
 - [AI×年度末・新年度の仕事 完全まとめ｜評価・異動の挨拶・引き継ぎ・新人の受け入れまで]({{ '/nendomatsu-guide/' | relative_url }}) — 年度の変わり目の文書を場面別に
 

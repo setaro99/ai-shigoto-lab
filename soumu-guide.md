@@ -23,6 +23,7 @@ description: "就業規則の改定周知、防災訓練や大掃除の案内、
 
 - [年末年始休業のお知らせをAIで書く｜取引先向け例文と型]({{ site.baseurl }}{% post_url 2026-10-03-ai-nenmatsu-nenshi-kyugyo-annai %}) — 最終営業日・業務再開日・緊急連絡先をメール、Web掲載、掲示に使い回す
 - [事務所移転のお知らせをAIで書く｜取引先向け例文と型]({{ site.baseurl }}{% post_url 2026-11-16-ai-jimusho-iten-oshirase %}) — 新旧の住所・電話番号と、相手にお願いする変更を一覧にする
+- [新年度の担当者変更のお知らせをAIで書く｜取引先への一斉連絡]({{ site.baseurl }}{% post_url 2026-12-24-ai-tantosha-henko-oshirase %}) — 複数の担当替えを、取引先ごとに必要な変更だけに絞って部署名で知らせる
 
 ## 年末にまとめて来る仕事
 

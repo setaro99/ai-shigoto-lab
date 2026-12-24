@@ -147,6 +147,7 @@ AIが教えるボタンの名前は、Wordのバージョンによって実際�
 ## あわせて読みたい
 
 - [送付状をAIで書く｜書類郵送・FAXの例文と型]({{ site.baseurl }}{% post_url 2026-12-01-ai-shorui-soufujo %}) — 宛名を差し込む送付状の本文を整えたいときに
+- [新年度の担当者変更のお知らせをAIで書く｜取引先への一斉連絡]({{ site.baseurl }}{% post_url 2026-12-24-ai-tantosha-henko-oshirase %}) — 会社ごとに担当者名だけが違うお知らせの文面を作るときに
 - [ビジネス年賀状の文面をAIで作る｜添え書きの例文]({{ site.baseurl }}{% post_url 2026-11-15-ai-nengajo-soegaki %}) — 宛名を刷り終えたあとの一言に
 - [Excelで氏名を姓と名に分ける｜AIで関数を作る方法]({{ site.baseurl }}{% post_url 2026-11-13-ai-excel-shimei-bunkatsu %}) — 住所録の氏名を整えたいときに
 - [Excelの表記ゆれをAIで統一｜全角半角のばらつき解消]({{ site.baseurl }}{% post_url 2026-08-16-ai-excel-hyokiyure %}) — 会社名や住所の書き方をそろえたいときに

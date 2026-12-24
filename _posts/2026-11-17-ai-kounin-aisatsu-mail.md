@@ -106,6 +106,7 @@ AIの下書きはそのまま送らず、次の点だけは自分の目で確認
 ## あわせて読みたい
 
 - [異動・転勤の挨拶メールをAIで書く｜例文とプロンプト]({{ site.baseurl }}{% post_url 2026-08-05-ai-ido-tenkin-aisatsu-mail %})
+- [新年度の担当者変更のお知らせをAIで書く｜取引先への一斉連絡]({{ site.baseurl }}{% post_url 2026-12-24-ai-tantosha-henko-oshirase %}) — 後任個人の挨拶の前に、部署として複数の担当替えをまとめて知らせるときに
 - [引き継ぎ書をAIで10分｜抜け漏れを防ぐコツ]({{ site.baseurl }}{% post_url 2026-07-21-ai-hikitsugisho %})
 - [名刺交換後の挨拶メールをAIで書く｜当日中に送る例文]({{ site.baseurl }}{% post_url 2026-11-06-ai-meishi-koukan-aisatsu-mail %})
 - [メールの件名をAIで改善｜開封されやすい書き方とプロンプト]({{ site.baseurl }}{% post_url 2026-10-17-ai-mail-kenmei %})
