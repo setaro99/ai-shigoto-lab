@@ -74,6 +74,7 @@ AIが作った質問リストはそのまま使いやすい形になっていま
 - [面接日程調整メールをAIで書く｜候補者への連絡]({{ site.baseurl }}{% post_url 2026-10-25-ai-mensetsu-nittei-chosei-mail %})
 - [転職面接の想定問答をAIで練習｜答えが浅くなる原因と回答づくりのプロンプト]({{ site.baseurl }}{% post_url 2026-11-11-ai-tenshoku-mensetsu-taiou %}) — 応募者側の準備
 - [AI×人事評価・面接 完全まとめ｜目標設定・自己評価・面接・有給申請まで]({{ '/jinji-guide/' | relative_url }}) — 人事まわりの記事を場面別にまとめたページ
+- [面接の逆質問をAIで考える｜就活生が企業研究から作る質問リスト]({{ site.baseurl }}{% post_url 2026-12-25-ai-gyaku-shitsumon %}) — 応募者側が面接の最後に聞く質問を、どう準備しているかを知りたいときに
 
 ---
 

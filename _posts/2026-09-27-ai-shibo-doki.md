@@ -88,6 +88,7 @@ AIが作った文章は整っていますが、提出する前に必ず次の3�
 - [内定通知メールをAIで書く｜条件・期限の伝え方とプロンプト]({{ site.baseurl }}{% post_url 2026-09-28-ai-naitei-tsuchi-mail %})
 - [転職面接の想定問答をAIで練習｜答えが浅くなる原因と回答づくりのプロンプト]({{ site.baseurl }}{% post_url 2026-11-11-ai-tenshoku-mensetsu-taiou %})
 - [ガクチカをAIで整理する｜「話すことがない」から経験を掘り起こす質問]({{ site.baseurl }}{% post_url 2026-12-16-ai-gakuchika-keiken-horiokoshi %}) — 新卒の就活の方は、志望動機の前に「学生時代に力を入れたこと」を経験から掘り起こすときに
+- [面接の逆質問をAIで考える｜就活生が企業研究から作る質問リスト]({{ site.baseurl }}{% post_url 2026-12-25-ai-gyaku-shitsumon %}) — 新卒の就活の方は、企業研究のメモから面接で聞く質問も作っておきたいときに
 
 ---
 

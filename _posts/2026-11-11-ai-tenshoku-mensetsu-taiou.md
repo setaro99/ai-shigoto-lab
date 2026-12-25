@@ -62,6 +62,7 @@ description: "転職面接で聞かれる質問への答えを、AIで下書き�
 - [志望動機をAIで書く｜「なぜこの会社か」が伝わる例文とプロンプト]({{ site.baseurl }}{% post_url 2026-09-27-ai-shibo-doki %})
 - [職務経歴書をAIで書く｜実績が伝わる書き方とプロンプト]({{ site.baseurl }}{% post_url 2026-09-26-ai-shokumu-keirekisho %})
 - [ガクチカをAIで整理する｜「話すことがない」から経験を掘り起こす質問]({{ site.baseurl }}{% post_url 2026-12-16-ai-gakuchika-keiken-horiokoshi %}) — 新卒の就活の方は、面接で話すガクチカの候補を経験から選ぶときに
+- [面接の逆質問をAIで考える｜就活生が企業研究から作る質問リスト]({{ site.baseurl }}{% post_url 2026-12-25-ai-gyaku-shitsumon %}) — 聞かれる側の準備のあとに、自分から聞く質問を用意するときに（就活生向けですが考え方は参考になります）
 
 ---
 

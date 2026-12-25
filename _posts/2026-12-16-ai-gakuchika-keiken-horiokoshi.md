@@ -106,10 +106,11 @@ AIに「私のガクチカを書いて」と頼むと、経験していない出
 - [志望動機をAIで整理する｜自分の経験から言葉にする手順]({{ site.baseurl }}{% post_url 2026-09-27-ai-shibo-doki %}) — ガクチカの次に、「なぜその会社か」を考えるときに
 - [転職面接の想定問答をAIで練習する]({{ site.baseurl }}{% post_url 2026-11-11-ai-tenshoku-mensetsu-taiou %}) — 面接での受け答えの練習の考え方を知りたいときに（転職者向けですが型は参考になります）
 - [新入社員の自己紹介をAIで考える｜配属初日の1分スピーチ]({{ site.baseurl }}{% post_url 2026-12-21-ai-shinnyu-shain-jikoshokai %}) — 内定後、入社して配属初日に1分で自己紹介するときに（ガクチカで掘り起こした経験を1つ使えます）
+- [面接の逆質問をAIで考える｜就活生が企業研究から作る質問リスト]({{ site.baseurl }}{% post_url 2026-12-25-ai-gyaku-shitsumon %}) — 面接の最後の「何か質問はありますか」に、自分の経験とつなげた質問を用意するときに
 
 ---
 
-自己分析から、ES、面接の準備まで、就活生が自分の言葉で進めるためのAIの使い方をまとめた本があります。**[『就活生のためのAI自己分析・ES・面接準備術』](https://www.amazon.co.jp/dp/B0HQ5RTJN7)**（著: イイヅカ ミナト／Kindle Unlimited会員は¥0）。「AI仕事術ラボ」シリーズの1冊です。
+自己分析から、ES、面接の準備まで、就活生が自分の言葉で進めるためのAIの使い方をまとめた本があります。**[『就活生のためのAI自己分析・ES・面接準備術』](https://www.amazon.co.jp/dp/B0HQ5RTJN7)**（著: イイヅカ ミナト／¥499・Kindle Unlimited会員は¥0）。「AI仕事術ラボ」シリーズの1冊です。
 
 <a class="book-cta" href="https://www.amazon.co.jp/dp/B0HQ5RTJN7">Amazonで見る →</a>
 

@@ -87,6 +87,7 @@ AIが作った文章は整っていますが、提出する前に必ず次の3�
 - [人事評価コメントをAIで書く｜項目別の例文とプロンプト]({{ site.baseurl }}{% post_url 2026-07-23-ai-jinji-hyoka-comment %})
 - [転職面接の想定問答をAIで練習｜答えが浅くなる原因と回答づくりのプロンプト]({{ site.baseurl }}{% post_url 2026-11-11-ai-tenshoku-mensetsu-taiou %})
 - [ガクチカをAIで整理する｜「話すことがない」から経験を掘り起こす質問]({{ site.baseurl }}{% post_url 2026-12-16-ai-gakuchika-keiken-horiokoshi %}) — 新卒の就活の方は、職務経歴の代わりにアルバイト・ゼミ・サークルの経験を棚卸しするときに
+- [面接の逆質問をAIで考える｜就活生が企業研究から作る質問リスト]({{ site.baseurl }}{% post_url 2026-12-25-ai-gyaku-shitsumon %}) — 書類の次に、面接で自分から聞く質問を考えるときに（就活生向け）
 
 ---
 
