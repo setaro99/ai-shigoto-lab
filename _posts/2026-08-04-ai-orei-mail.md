@@ -93,6 +93,7 @@ AIが作った文面はそのまま使えることが多いですが、送信前
 - [受領メールをAIで書く｜「受け取りました」の例文と型]({{ site.baseurl }}{% post_url 2026-12-07-ai-juryo-kakunin-mail %}) — 資料や書類が届いたことを、お礼と一緒に手短に知らせたいときに
 - [忘年会のお礼メールをAIで書く｜上司・取引先への例文]({{ site.baseurl }}{% post_url 2026-12-10-ai-bonenkai-orei-mail %}) — 忘年会や会食の翌朝に送るお礼に
 - [紹介メールをAIで書く｜人をつなぐ例文と型]({{ site.baseurl }}{% post_url 2026-12-11-ai-shokai-mail %}) — 人を紹介する側になったときの、打診と引き合わせの型
+- [OB・OG訪問のお願いとお礼メールをAIで書く｜就活生の例文と型]({{ site.baseurl }}{% post_url 2026-12-26-ai-obog-houmon-mail %}) — 学生の方が、OB・OG訪問のお礼を送るときに
 
 ---
 

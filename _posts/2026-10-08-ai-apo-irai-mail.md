@@ -123,6 +123,7 @@ AIの下書きは、そのまま送らずに次の点を確認してください
 - [名刺交換後の挨拶メールをAIで書く｜当日中に送る例文]({{ site.baseurl }}{% post_url 2026-11-06-ai-meishi-koukan-aisatsu-mail %})
 - [リスケのお願いメールをAIで書く｜日程変更の例文]({{ site.baseurl }}{% post_url 2026-11-19-ai-reschedule-mail %})
 - [紹介メールをAIで書く｜人をつなぐ例文と型]({{ site.baseurl }}{% post_url 2026-12-11-ai-shokai-mail %}) — 知人や取引先を介して相手につないでもらうときに
+- [OB・OG訪問のお願いとお礼メールをAIで書く｜就活生の例文と型]({{ site.baseurl }}{% post_url 2026-12-26-ai-obog-houmon-mail %}) — 学生の方が、面識のない社会人の先輩に訪問をお願いするときに
 
 ---
 

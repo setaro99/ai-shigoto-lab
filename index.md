@@ -20,7 +20,7 @@ title: AI仕事術ラボ｜コピペで使えるAI仕事術
 - [事務作業]({{ '/gyomu-guide/' | relative_url }}) — 週報・引き継ぎ・社内文書
 - [報告書]({{ '/houkoku-guide/' | relative_url }}) — 週報・月次・出張・ミスの報告
 - [総務の仕事]({{ '/soumu-guide/' | relative_url }}) — 社内周知・取引先へのお知らせ
-- [人事評価・面接]({{ '/jinji-guide/' | relative_url }}) — 目標設定・自己評価・面接・有給申請
+- [人事評価・面接]({{ '/jinji-guide/' | relative_url }}) — 目標設定・自己評価・面接・就活と転職の準備・有給申請
 - [広報・周知文]({{ '/koho-guide/' | relative_url }}) — プレスリリース・社内報・住民向け案内
 - [介護・看護・医療の記録と連絡]({{ '/iryo-kaigo-guide/' | relative_url }}) — 介護記録・申し送り・家族への連絡・院内のお知らせ
 
