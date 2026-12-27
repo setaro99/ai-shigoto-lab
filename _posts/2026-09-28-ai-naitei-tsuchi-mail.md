@@ -70,6 +70,7 @@ AIの文章はそのまま使えることが多いですが、応募者に送る
 - [不採用通知メールをAIで書く｜例文とプロンプト]({{ site.baseurl }}{% post_url 2026-08-15-ai-fusaiyou-tsuuchi-mail %})
 - [求人票をAIで書く｜応募が集まる文章とプロンプト]({{ site.baseurl }}{% post_url 2026-08-13-ai-kyujinhyo %})
 - [面接評価コメントをAIで書く｜合否判断に使える例文とプロンプト]({{ site.baseurl }}{% post_url 2026-08-11-ai-mensetsu-hyoka-comment %})
+- [内定辞退の連絡をAIで整える｜メールと電話で伝える順番と例文]({{ site.baseurl }}{% post_url 2026-12-27-ai-naitei-jitai-renraku %}) — この記事とは逆の立場で、内定を受けた学生が辞退を伝えるときの記事です
 - [AIメール術 完全まとめ｜お詫び・断り・催促・英語まで]({{ '/mail-guide/' | relative_url }})
 
 ---

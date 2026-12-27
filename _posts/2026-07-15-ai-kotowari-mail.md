@@ -80,6 +80,7 @@ AIが作った文章は自然に読めても、そのまま送るには不十分
 - [AIメール術 完全まとめ｜お詫び・断り・催促・英語まで]({{ '/mail-guide/' | relative_url }})
 - [値下げ要求への返信メールをAIで書く｜価格交渉のプロンプト]({{ site.baseurl }}{% post_url 2026-09-08-ai-nesage-yokyu-mail %})
 - [承諾メールをAIで書く｜依頼を引き受ける例文と型]({{ site.baseurl }}{% post_url 2026-12-09-ai-shodaku-mail %}) — 逆に、引き受けると決めたときに
+- [内定辞退の連絡をAIで整える｜メールと電話で伝える順番と例文]({{ site.baseurl }}{% post_url 2026-12-27-ai-naitei-jitai-renraku %}) — 就活で、内定をもらった会社に断りの連絡を入れるときに
 
 ---
 
