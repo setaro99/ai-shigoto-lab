@@ -42,6 +42,7 @@ description: "目標設定シート、自己評価シート、人事評価コメ
 
 - [ガクチカをAIで整理する｜「話すことがない」から経験を掘り起こす質問]({{ site.baseurl }}{% post_url 2026-12-16-ai-gakuchika-keiken-horiokoshi %}) — アルバイトやゼミの経験を、質問に答えながら棚卸しする
 - [OB・OG訪問のお願いとお礼メールをAIで書く｜就活生の例文と型]({{ site.baseurl }}{% post_url 2026-12-26-ai-obog-houmon-mail %}) — お願い・日程の返信・お礼の3通を下書きする
+- [グループディスカッションの準備をAIで練習｜役割と話の進め方]({{ site.baseurl }}{% post_url 2026-12-28-ai-group-discussion-renshu %}) — AIに他の学生役を頼み、話に入る一言と時間配分を練習する
 - [面接の逆質問をAIで考える｜就活生が企業研究から作る質問リスト]({{ site.baseurl }}{% post_url 2026-12-25-ai-gyaku-shitsumon %}) — 「最後に何か質問はありますか」に自分の言葉で備える
 - [内定辞退の連絡をAIで整える｜メールと電話で伝える順番と例文]({{ site.baseurl }}{% post_url 2026-12-27-ai-naitei-jitai-renraku %}) — 電話の台本と、その日のうちに送るメールを下書きする
 
