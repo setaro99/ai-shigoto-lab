@@ -88,6 +88,7 @@ AIが整えた議事録は読みやすい形になっていますが、社内外
 - [長い資料をAIで要約する｜上司に3行で伝える手順]({{ site.baseurl }}{% post_url 2026-11-25-ai-shiryo-youyaku %}) — 会議で配られた長い資料の要点を先につかんでおきたいときに
 - [PTA・自治会のお知らせ文と議事録をAIで下書きする手順]({{ site.baseurl }}{% post_url 2026-11-25-ai-pta-jichikai-oshirase-gijiroku %}) — PTAや自治会の役員会の議事録を任されたとき
 - [会議の司会をAIで準備｜進行台本と声かけの例文]({{ site.baseurl }}{% post_url 2026-11-29-ai-kaigi-shikai-daihon %}) — 記録係だけでなく、司会も任されたときに
+- [AI×事務作業 完全まとめ｜週報・引き継ぎ・社内文書まで]({{ '/gyomu-guide/' | relative_url }})
 
 ---
 

@@ -128,6 +128,7 @@ AIが作った台本は、次の点を自分の目で確かめてから使って
 - [議事録をAIで清書する方法｜走り書きメモから10分で]({{ site.baseurl }}{% post_url 2026-07-14-ai-gijiroku-seisho %}) — 会議後の記録をまとめるときに
 - [朝礼スピーチをAIで作る｜1分・3分で使える例文とプロンプト]({{ site.baseurl }}{% post_url 2026-09-04-ai-chorei-speech %}) — 人前で話す短い原稿を用意したいときに
 - [会議の欠席メールをAIで書く｜角が立たない例文と型]({{ site.baseurl }}{% post_url 2026-12-02-ai-kaigi-kesseki-mail %}) — 参加する側として、出られない会議の連絡をするときに
+- [グループディスカッションの準備をAIで練習｜役割と話の進め方]({{ site.baseurl }}{% post_url 2026-12-28-ai-group-discussion-renshu %}) — 就活生の方が、選考での話し合いの進め方を練習するときに
 
 ---
 

@@ -140,6 +140,7 @@ AIが整理してくれるのは「何が決まっていないか」まで。**�
 - [上司への相談をAIで整理｜伝わる切り出し方と型]({{ site.baseurl }}{% post_url 2026-11-18-ai-joshi-soudan %})
 - [長い資料をAIで要約する｜上司に3行で伝える手順]({{ site.baseurl }}{% post_url 2026-11-25-ai-shiryo-youyaku %}) — 「要点だけ教えて」と頼まれたときの進め方
 - [承諾メールをAIで書く｜依頼を引き受ける例文と型]({{ site.baseurl }}{% post_url 2026-12-09-ai-shodaku-mail %}) — 確認したうえで、範囲と期限をそろえて引き受けるときに
+- [AI×事務作業 完全まとめ｜週報・引き継ぎ・社内文書まで]({{ '/gyomu-guide/' | relative_url }})
 
 ---
 

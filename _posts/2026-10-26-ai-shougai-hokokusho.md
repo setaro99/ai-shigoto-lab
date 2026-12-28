@@ -101,6 +101,7 @@ AIの文章は読みやすく整っているぶん、誤りがあっても気づ
 - [ヒヤリハット報告書をAIで書く｜再発防止までの書き方]({{ site.baseurl }}{% post_url 2026-09-15-ai-hiyari-hatto-hokokusho %})
 - [始末書をAIで書く｜反省文にならない書き方とプロンプト]({{ site.baseurl }}{% post_url 2026-07-31-ai-shimatsusho %})
 - [AIで引き継ぎ書を10分｜抜け漏れを防ぐコツ]({{ site.baseurl }}{% post_url 2026-07-21-ai-hikitsugisho %})
+- [AI×報告書 完全まとめ｜週報・月次・出張・ミスの報告まで]({{ '/houkoku-guide/' | relative_url }})
 
 ## まとめ
 
