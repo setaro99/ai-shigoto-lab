@@ -157,6 +157,7 @@ AIの下書きは整って見えますが、次の点は自分の目で確かめ
 - [お礼メールをAIで書く｜取引先・上司への例文とプロンプト]({{ site.baseurl }}{% post_url 2026-08-04-ai-orei-mail %}) — 受領だけでなく、しっかり感謝を伝えたいときに
 - [訂正メールをAIで書く｜誤記・添付ミスの例文とプロンプト]({{ site.baseurl }}{% post_url 2026-10-02-ai-teisei-mail %}) — 自分の添付もれに気づいたときに
 - [承諾メールをAIで書く｜依頼を引き受ける例文と型]({{ site.baseurl }}{% post_url 2026-12-09-ai-shodaku-mail %}) — 受け取った依頼を引き受けると返事するときに
+- [確定申告期の資料回収メールをAIで書く｜士業事務所の例文]({{ site.baseurl }}{% post_url 2026-12-29-ai-kakutei-shinkoku-shiryo-kaishu-mail %}) — 受け取った資料に不足があり、残りをお願いするときに
 - [AIメール術 完全まとめ｜お詫び・断り・催促・英語まで]({{ '/mail-guide/' | relative_url }})
 
 ---
