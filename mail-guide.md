@@ -32,6 +32,7 @@ description: "お詫び・断り・催促・クレーム対応・値上げ案内
 - [AIでお詫びメールを書く｜コピペで使える例文とプロンプト]({{ site.baseurl }}{% post_url 2026-07-14-ai-owabi-mail %}) — 言い訳がましくならず、誠意が伝わる謝罪文の型
 - [角の立たない断りメールの書き方｜AIプロンプト付き]({{ site.baseurl }}{% post_url 2026-07-15-ai-kotowari-mail %}) — 依頼を断りつつ関係を壊さない伝え方
 - [催促メールをAIで書く｜角の立たない例文とプロンプト]({{ site.baseurl }}{% post_url 2026-07-24-ai-saisoku-mail %}) — 返信・入金が来ないときに角を立てず催促する文面
+- [確定申告期の資料回収メールをAIで書く｜士業事務所の例文]({{ site.baseurl }}{% post_url 2026-12-29-ai-kakutei-shinkoku-shiryo-kaishu-mail %}) — 顧問先へ、まだ届いていない資料だけを番号付きの一覧で伝える型と、2回目の再連絡
 - [値上げ案内メールをAIで書く｜角が立たない例文とプロンプト]({{ site.baseurl }}{% post_url 2026-07-28-ai-neage-annai-mail %}) — 値上げを伝えつつ信頼を損なわない案内文
 - [不採用通知メールをAIで書く｜例文とプロンプト]({{ site.baseurl }}{% post_url 2026-08-15-ai-fusaiyou-tsuuchi-mail %}) — 結果への触れ方を簡潔にしつつ、感謝が伝わる不採用連絡
 - [値下げ要求への返信メールをAIで書く｜価格交渉のプロンプト]({{ site.baseurl }}{% post_url 2026-09-08-ai-nesage-yokyu-mail %}) — 要求を受け止めつつ代替案を示して関係を保つ返信の型
